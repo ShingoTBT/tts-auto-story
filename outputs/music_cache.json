@@ -54,7 +54,7 @@
    "id": "7426810247123355665",
    "name": "Heartwarming, mysterious, natural, everyday(1577494) / Sumochi",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 182
   },
@@ -144,7 +144,7 @@
    "id": "7494506228170835985",
    "name": "ピクニックしようよ / kimimi",
    "genres": [
-    "ALL"
+    "CHINESE_STYLE"
    ],
    "sec": 59
   },
@@ -152,8 +152,7 @@
    "id": "7669211509596227585",
    "name": "AFTER THE S / Focus on Christ",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 28
   },
