@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-11-28",
+ "saved_at": "2026-11-29",
  "tracks": [
   {
    "id": "7462757141536884753",
@@ -54,7 +54,7 @@
    "id": "7426810247123355665",
    "name": "Heartwarming, mysterious, natural, everyday(1577494) / Sumochi",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 182
   },
@@ -102,7 +102,7 @@
    "id": "7315927291699595266",
    "name": "禁止区 / shimtone",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 171
   },
@@ -152,7 +152,8 @@
    "id": "7669211509596227585",
    "name": "AFTER THE S / Focus on Christ",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 28
   },
@@ -574,7 +575,7 @@
    "id": "7559429513780922385",
    "name": "Calling Me Back / Victoria James",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
