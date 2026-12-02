@@ -220,7 +220,7 @@
    "id": "6677818042056968971",
    "name": "Ding / BCD Studio",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -445,7 +445,7 @@
    "id": "6926185763851732994",
    "name": "A powerful and positive song that supports the challenge(965598) / Studio Crossbred",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 113
   },
@@ -641,7 +641,7 @@
    "id": "6902470349854623746",
    "name": "Gotta Be / Seemann",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -780,7 +780,7 @@
    "id": "7413011603664259088",
    "name": "Double Apple / David Cutter Music",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 104
   }
