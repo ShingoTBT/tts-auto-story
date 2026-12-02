@@ -13,7 +13,7 @@
    "id": "6828854375641778177",
    "name": "Unshifted / Park Bird",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -220,7 +220,7 @@
    "id": "6677818042056968971",
    "name": "Ding / BCD Studio",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -445,7 +445,7 @@
    "id": "6926185763851732994",
    "name": "A powerful and positive song that supports the challenge(965598) / Studio Crossbred",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 113
   },
@@ -780,7 +780,7 @@
    "id": "7413011603664259088",
    "name": "Double Apple / David Cutter Music",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 104
   }
