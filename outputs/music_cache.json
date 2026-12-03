@@ -78,7 +78,7 @@
    "id": "7316855409309468673",
    "name": "かくれんぼ？ / MAKOOTO",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 100
   },
@@ -86,7 +86,7 @@
    "id": "7316298716276099074",
    "name": "mission name NINJA / 稿屋 隆",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 128
   },
@@ -421,7 +421,7 @@
   },
   {
    "id": "7449803023785297937",
-   "name": "My Zen Mornings / soulful beats & soave lofi",
+   "name": "My Zen Mornings / soulful beats",
    "genres": [
     "EASY_LISTENING"
    ],
@@ -764,7 +764,7 @@
    "id": "6925911154694817794",
    "name": "Nursery rhyme \"Hometown / Furusato\" Guitar solo(956694) / MITU",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 54
   },
