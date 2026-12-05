@@ -69,7 +69,7 @@
    "id": "7315742186954885121",
    "name": "気づいて / ハシマミ",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 142
   },
@@ -216,7 +216,7 @@
    "id": "7316298766741784577",
    "name": "不安、恐怖、戦慄 / KK",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 216
   },
@@ -314,8 +314,7 @@
    "id": "7608823458475640849",
    "name": "in my room / Mofeny",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 143
   },
