@@ -94,7 +94,7 @@
    "id": "7478947357292824577",
    "name": "春風 / CopyA",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 59
   },
@@ -127,7 +127,7 @@
    "id": "7315742186954885121",
    "name": "気づいて / ハシマミ",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 142
   },
@@ -199,8 +199,7 @@
    "id": "7399687928785668113",
    "name": "SHADOWS FALL / DJ Daniel Havij",
    "genres": [
-    "ELECTRONIC",
-    "TRANCE"
+    "ALL"
    ],
    "sec": 24
   },
@@ -478,7 +477,7 @@
    "id": "7620515850291251216",
    "name": "Driving Through What We Were / Velvet Smoke",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 15
   },
@@ -590,7 +589,8 @@
    "id": "7475592702593665040",
    "name": "Ultra Titan - Dj Version / Kgod the destroyer",
    "genres": [
-    "ALL"
+    "ELECTRONIC",
+    "TECHNO"
    ],
    "sec": 145
   },
