@@ -5,7 +5,7 @@
    "id": "7315927291699595266",
    "name": "禁止区 / shimtone",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 171
   },
@@ -13,7 +13,7 @@
    "id": "7316669867447732225",
    "name": "Flutter / かずち",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 106
   },
@@ -405,7 +405,7 @@
    "id": "7390163202694514689",
    "name": "Bon Bon / Fcukers",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -575,8 +575,7 @@
    "id": "6681456162199571213",
    "name": "Late Spring / BCD Studio",
    "genres": [
-    "CHILL_BEATS",
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 64
   },
@@ -584,7 +583,7 @@
    "id": "7033745785624496129",
    "name": "Mari-Mari / Benyamin S",
    "genres": [
-    "ALL"
+    "LATIN"
    ],
    "sec": 60
   },
@@ -690,7 +689,7 @@
    "id": "7343575079509723138",
    "name": "Airplane Mode (Tropical Version) / Outer Circle",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 67
   },
