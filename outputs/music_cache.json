@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-05",
+ "saved_at": "2026-12-06",
  "tracks": [
   {
    "id": "7315927291699595266",
@@ -69,7 +69,7 @@
    "id": "7536049573799348241",
    "name": "歪むカオ / ilodolly",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 41
   },
@@ -462,7 +462,7 @@
    "id": "7620515850291251216",
    "name": "Driving Through What We Were / Velvet Smoke",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 15
   },
@@ -633,7 +633,7 @@
    "id": "7426812581069293584",
    "name": "Stylish Afrobeat Amapiano♬for TikTok,Vlog,Twitch(1574492) / Ninja Muzik Tokyo",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 183
   },
@@ -666,7 +666,7 @@
    "id": "6712714275724954379",
    "name": "New X / BCD Studio",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 38
   },
@@ -722,8 +722,7 @@
    "id": "7229128335733114882",
    "name": "skatin around / deja blue",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   }
