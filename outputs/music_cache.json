@@ -94,7 +94,7 @@
    "id": "7478947357292824577",
    "name": "春風 / CopyA",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 59
   },
@@ -151,7 +151,7 @@
    "id": "7315927658475374593",
    "name": "逃げた実験体 / キュス",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 180
   },
@@ -241,7 +241,7 @@
    "id": "7508591818407495681",
    "name": "Iswed / shimtone",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 99
   },
@@ -266,7 +266,7 @@
    "id": "7316855536216049665",
    "name": "クッキング・ウォー / 稿屋 隆",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 71
   },
@@ -518,7 +518,7 @@
    "id": "7441621664770983952",
    "name": "Diggin Deeper / Will Harrison",
    "genres": [
-    "ALL"
+    "COUNTRY"
    ],
    "sec": 60
   },
@@ -590,8 +590,7 @@
    "id": "7475592702593665040",
    "name": "Ultra Titan - Dj Version / Kgod the destroyer",
    "genres": [
-    "ELECTRONIC",
-    "TECHNO"
+    "ALL"
    ],
    "sec": 145
   },
