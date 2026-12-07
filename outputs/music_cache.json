@@ -102,8 +102,7 @@
    "id": "7499747820896356368",
    "name": "幸せな花を咲かせていこう / Wonderful Flower",
    "genres": [
-    "POP",
-    "CHINESE_POP"
+    "ALL"
    ],
    "sec": 41
   },
@@ -183,7 +182,7 @@
    "id": "7316298766741784577",
    "name": "不安、恐怖、戦慄 / KK",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 216
   },
@@ -199,8 +198,7 @@
    "id": "7399687928785668113",
    "name": "SHADOWS FALL / DJ Daniel Havij",
    "genres": [
-    "ELECTRONIC",
-    "TRANCE"
+    "ALL"
    ],
    "sec": 24
   },
@@ -510,7 +508,7 @@
    "id": "7316482932205799425",
    "name": "so sweet / 稿屋 隆",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -623,7 +621,7 @@
    "id": "6902470349854623746",
    "name": "Gotta Be / Seemann",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
