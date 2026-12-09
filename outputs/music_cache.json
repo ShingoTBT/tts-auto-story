@@ -182,7 +182,8 @@
    "id": "7520019336146552833",
    "name": "Red Dragon - Instrumental / Dudja",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -198,7 +199,7 @@
    "id": "7657970147118221329",
    "name": "Try - Instrumental / NROC",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -311,7 +312,7 @@
    "id": "7641671911731480593",
    "name": "TRUE DANGER - INSTRUMENTAL / Muscle D",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 111
   },
@@ -384,7 +385,7 @@
    "id": "7466083056932128769",
    "name": "Slo Mo - Instrumental / nottannercarlson",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -417,7 +418,7 @@
    "id": "7465244537657722881",
    "name": "Obsidian - Instrumental / Nylist",
    "genres": [
-    "METAL"
+    "ALL"
    ],
    "sec": 60
   },
@@ -483,8 +484,7 @@
    "id": "6733575475358091266",
    "name": "Parano - Instrumental / TromatizMusic",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -541,7 +541,7 @@
    "id": "6749807613224945666",
    "name": "Mobb Enemies - Instrumental / Arkatech Beatz",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -598,7 +598,7 @@
    "id": "7436195964811708417",
    "name": "Emily (Instrumental) / Fox and The Law",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -672,7 +672,8 @@
    "id": "7499747820896356368",
    "name": "幸せな花を咲かせていこう / Wonderful Flower",
    "genres": [
-    "ALL"
+    "POP",
+    "CHINESE_POP"
    ],
    "sec": 41
   },
@@ -696,7 +697,7 @@
    "id": "7478947357292824577",
    "name": "春風 / CopyA",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 59
   },
@@ -769,7 +770,8 @@
    "id": "7201114751034722305",
    "name": "Wings - Instrumental / K. Sparks & Ricardo Schneider & Hoffy Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 60
   },
