@@ -85,7 +85,7 @@
    "id": "7470984485069228048",
    "name": "Unseen - Instrumental / Then It Ends",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -209,7 +209,7 @@
    "id": "6985707087279949826",
    "name": "Sugar (Instrumental) / Ultra Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -241,7 +241,8 @@
    "id": "7658086630465914896",
    "name": "Confetti - Instrumental / Tomi Marfă & ASHU",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 58
   },
@@ -346,7 +347,7 @@
    "id": "7644749088827656193",
    "name": "compromise - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -386,7 +387,7 @@
    "id": "7557449686984067089",
    "name": "recover - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 117
   },
@@ -394,7 +395,7 @@
    "id": "7657970147118221329",
    "name": "Try - Instrumental / NROC",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -582,7 +583,7 @@
    "id": "7244264164016867329",
    "name": "Our World (Upper Moons Demon Slayer) - Instrumental Version / None Like Joshua & Tyler Clark",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 52
   },
@@ -590,7 +591,7 @@
    "id": "7316670019470985217",
    "name": "危機 / かずち",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 94
   },
@@ -737,7 +738,7 @@
    "id": "7316298766741784577",
    "name": "不安、恐怖、戦慄 / KK",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 216
   },
@@ -770,7 +771,7 @@
    "id": "7508591818407495681",
    "name": "Iswed / shimtone",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 99
   },
