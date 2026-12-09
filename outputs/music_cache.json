@@ -385,7 +385,7 @@
    "id": "7466083056932128769",
    "name": "Slo Mo - Instrumental / nottannercarlson",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -418,7 +418,7 @@
    "id": "7465244537657722881",
    "name": "Obsidian - Instrumental / Nylist",
    "genres": [
-    "ALL"
+    "METAL"
    ],
    "sec": 60
   },
@@ -484,7 +484,8 @@
    "id": "6733575475358091266",
    "name": "Parano - Instrumental / TromatizMusic",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -541,7 +542,7 @@
    "id": "6749807613224945666",
    "name": "Mobb Enemies - Instrumental / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -598,7 +599,7 @@
    "id": "7436195964811708417",
    "name": "Emily (Instrumental) / Fox and The Law",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -697,7 +698,7 @@
    "id": "7478947357292824577",
    "name": "春風 / CopyA",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 59
   },
@@ -705,7 +706,7 @@
    "id": "7316298716276099074",
    "name": "mission name NINJA / 稿屋 隆",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 128
   },
