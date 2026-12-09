@@ -77,7 +77,7 @@
    "id": "7436195716597319681",
    "name": "Let It Rain - Instrumental / Ziv",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -85,7 +85,7 @@
    "id": "7470984485069228048",
    "name": "Unseen - Instrumental / Then It Ends",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -200,7 +200,8 @@
    "id": "6733574364869953537",
    "name": "Chargé - Instrumental / TromatizMusic",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -224,7 +225,7 @@
    "id": "6749807613162031105",
    "name": "My Way - Instrumental / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -240,8 +241,7 @@
    "id": "7658086630465914896",
    "name": "Confetti - Instrumental / Tomi Marfă & ASHU",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 58
   },
@@ -346,7 +346,7 @@
    "id": "7644749088827656193",
    "name": "compromise - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -394,7 +394,7 @@
    "id": "7657970147118221329",
    "name": "Try - Instrumental / NROC",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -402,7 +402,7 @@
    "id": "7514632522955261969",
    "name": "Tip Toe Creepers - Instrumental / Dudja",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -435,7 +435,7 @@
    "id": "7647767503774812176",
    "name": "gear - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -484,7 +484,8 @@
    "id": "7502632355661940737",
    "name": "Cosmic Rhythm - 32 BIT Instrumental / Mou5ZyZZ & Psycanalise & Mou5EmO",
    "genres": [
-    "ALL"
+    "ELECTRONIC",
+    "TRANCE"
    ],
    "sec": 60
   },
@@ -533,7 +534,7 @@
    "id": "7454654251102210065",
    "name": "What Have I Done - Instrumental / Sam Ock",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -769,7 +770,7 @@
    "id": "7508591818407495681",
    "name": "Iswed / shimtone",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 99
   },
@@ -777,7 +778,7 @@
    "id": "7489131565101844481",
    "name": "Cut Hack / Bruno Boe",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 59
   },
