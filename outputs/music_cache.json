@@ -61,7 +61,7 @@
    "id": "7436195190479816705",
    "name": "Lost (Instrumental) / Ghost In The Machine",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -165,7 +165,7 @@
    "id": "7581550304761464833",
    "name": "Ready For Glory - Instrumental / NROC",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -182,7 +182,8 @@
    "id": "7520019336146552833",
    "name": "Red Dragon - Instrumental / Dudja",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -222,7 +223,7 @@
    "id": "6817512359557335041",
    "name": "The guitar instrumental that sad arpeggio is impressive / Long leg music",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 227
   },
@@ -271,7 +272,7 @@
    "id": "7643723263929124865",
    "name": "87 - Instrumental / Bizzy SlauGhter",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -287,7 +288,7 @@
    "id": "6749799838080043009",
    "name": "Floaters (Instrumental) / Arkatech Beatz",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 195
   },
@@ -303,7 +304,7 @@
    "id": "6749807613162031105",
    "name": "My Way - Instrumental / Arkatech Beatz",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -311,7 +312,7 @@
    "id": "7641671911731480593",
    "name": "TRUE DANGER - INSTRUMENTAL / Muscle D",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 111
   },
@@ -360,7 +361,7 @@
    "id": "7652550364407187473",
    "name": "A refreshing and catchy synth track (instrumental)(1716020) / musicabeats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 130
   },
@@ -408,8 +409,7 @@
    "id": "6733574364869953537",
    "name": "Chargé - Instrumental / TromatizMusic",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -573,7 +573,8 @@
    "id": "7544530243253504016",
    "name": "STAY - Instrumental / MLLN",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -589,7 +590,7 @@
    "id": "6985707087279949826",
    "name": "Sugar (Instrumental) / Ultra Beats",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -704,7 +705,7 @@
    "id": "7316298716276099074",
    "name": "mission name NINJA / 稿屋 隆",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 128
   },
@@ -728,7 +729,7 @@
    "id": "7536049573799348241",
    "name": "歪むカオ / ilodolly",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 41
   },
@@ -786,7 +787,7 @@
    "id": "7021190041703548929",
    "name": "[Piano cover] Suwanee River(1114340) / Toshiyuki Tsuruha",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 91
   }
