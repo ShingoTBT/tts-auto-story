@@ -61,7 +61,7 @@
    "id": "7436195190479816705",
    "name": "Lost (Instrumental) / Ghost In The Machine",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -157,7 +157,7 @@
    "id": "7292463349462452226",
    "name": "Egoic - Instrumental / Earl Major",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -255,7 +255,8 @@
    "id": "7576695358953867265",
    "name": "vision - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 60
   },
@@ -263,7 +264,7 @@
    "id": "7543145068713314321",
    "name": "Daylight - Instrumental / Twisted Psykie",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -303,7 +304,7 @@
    "id": "6749807613162031105",
    "name": "My Way - Instrumental / Arkatech Beatz",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -351,8 +352,7 @@
    "id": "7658086630465914896",
    "name": "Confetti - Instrumental / Tomi Marfă & ASHU",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 58
   },
@@ -483,8 +483,7 @@
    "id": "6733575475358091266",
    "name": "Parano - Instrumental / TromatizMusic",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -590,7 +589,7 @@
    "id": "6985707087279949826",
    "name": "Sugar (Instrumental) / Ultra Beats",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -689,7 +688,7 @@
    "id": "7494506228170835985",
    "name": "ピクニックしようよ / kimimi",
    "genres": [
-    "ALL"
+    "CHINESE_STYLE"
    ],
    "sec": 59
   },
@@ -697,7 +696,7 @@
    "id": "7478947357292824577",
    "name": "春風 / CopyA",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 59
   },
@@ -705,7 +704,7 @@
    "id": "7316298716276099074",
    "name": "mission name NINJA / 稿屋 隆",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 128
   },
@@ -770,8 +769,7 @@
    "id": "7201114751034722305",
    "name": "Wings - Instrumental / K. Sparks & Ricardo Schneider & Hoffy Beats",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
