@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-09",
+ "saved_at": "2026-12-10",
  "tracks": [
   {
    "id": "7554158691043575824",
@@ -182,8 +182,7 @@
    "id": "7520019336146552833",
    "name": "Red Dragon - Instrumental / Dudja",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -199,7 +198,7 @@
    "id": "7657970147118221329",
    "name": "Try - Instrumental / NROC",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -255,8 +254,7 @@
    "id": "7576695358953867265",
    "name": "vision - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -328,7 +326,7 @@
    "id": "7473893327763736593",
    "name": "Cry Wolf - Instrumental / Dope Smoker",
    "genres": [
-    "METAL"
+    "ALL"
    ],
    "sec": 60
   },
@@ -510,7 +508,7 @@
    "id": "7619979834128025616",
    "name": "Jesus, You Created Me - Instrumental / JesusFollower",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -566,7 +564,7 @@
    "id": "7316669867447732225",
    "name": "Flutter / かずち",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 106
   },
@@ -607,7 +605,7 @@
    "id": "7514632522955261969",
    "name": "Tip Toe Creepers - Instrumental / Dudja",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -706,7 +704,7 @@
    "id": "7316298716276099074",
    "name": "mission name NINJA / 稿屋 隆",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 128
   },
@@ -730,7 +728,7 @@
    "id": "7536049573799348241",
    "name": "歪むカオ / ilodolly",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 41
   },
