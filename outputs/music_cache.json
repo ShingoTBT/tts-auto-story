@@ -13,7 +13,7 @@
    "id": "7369954634112256016",
    "name": "Kochana - Instrumental / Voy Anuszkiewicz",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 213
   },
@@ -21,7 +21,7 @@
    "id": "7464915820582504464",
    "name": "burberry covers - Instrumental / nottannercarlson",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 151
   },
@@ -85,7 +85,7 @@
    "id": "7657970147118221329",
    "name": "Try - Instrumental / NROC",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -142,7 +142,7 @@
    "id": "7365575276291754000",
    "name": "Casarão (Instrumental + Speed Up) / KOBASHY & Møøn$ølly666",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 30
   },
@@ -150,7 +150,8 @@
    "id": "7520019336146552833",
    "name": "Red Dragon - Instrumental / Dudja",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -158,7 +159,7 @@
    "id": "6733568708137977857",
    "name": "Ma Fille - Instrumental / TromatizMusic",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -239,7 +240,7 @@
    "id": "7644749088827656193",
    "name": "compromise - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -255,7 +256,7 @@
    "id": "7466083056932128769",
    "name": "Slo Mo - Instrumental / nottannercarlson",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -305,7 +306,8 @@
    "id": "7502632355661940737",
    "name": "Cosmic Rhythm - 32 BIT Instrumental / Mou5ZyZZ & Psycanalise & Mou5EmO",
    "genres": [
-    "ALL"
+    "ELECTRONIC",
+    "TRANCE"
    ],
    "sec": 60
   },
@@ -329,7 +331,7 @@
    "id": "7473893327763736593",
    "name": "Cry Wolf - Instrumental / Dope Smoker",
    "genres": [
-    "ALL"
+    "METAL"
    ],
    "sec": 60
   },
@@ -436,7 +438,7 @@
    "id": "6749807613224945666",
    "name": "Mobb Enemies - Instrumental / Arkatech Beatz",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -460,7 +462,7 @@
    "id": "7436195190479816705",
    "name": "Lost (Instrumental) / Ghost In The Machine",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -492,7 +494,7 @@
    "id": "7643723263929124865",
    "name": "87 - Instrumental / Bizzy SlauGhter",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -516,7 +518,7 @@
    "id": "7454654251102210065",
    "name": "What Have I Done - Instrumental / Sam Ock",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -549,7 +551,7 @@
    "id": "7651549647616149505",
    "name": "Vitamin (Instrumental) / LUMIN+US",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -573,7 +575,7 @@
    "id": "7555539957504231440",
    "name": "Fuck Your Feelings - Instrumental / Lamond",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -645,7 +647,8 @@
    "id": "7544530243253504016",
    "name": "STAY - Instrumental / MLLN",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -783,7 +786,8 @@
    "id": "7499747820896356368",
    "name": "幸せな花を咲かせていこう / Wonderful Flower",
    "genres": [
-    "ALL"
+    "POP",
+    "CHINESE_POP"
    ],
    "sec": 41
   },
@@ -807,7 +811,7 @@
    "id": "7478947357292824577",
    "name": "春風 / CopyA",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 59
   }
