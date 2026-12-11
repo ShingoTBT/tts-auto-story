@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-10",
+ "saved_at": "2026-12-11",
  "tracks": [
   {
    "id": "7333483998230038530",
@@ -21,7 +21,7 @@
    "id": "7464915820582504464",
    "name": "burberry covers - Instrumental / nottannercarlson",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 151
   },
@@ -85,7 +85,7 @@
    "id": "7657970147118221329",
    "name": "Try - Instrumental / NROC",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -101,7 +101,8 @@
    "id": "7576695358953867265",
    "name": "vision - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 60
   },
@@ -141,7 +142,7 @@
    "id": "7365575276291754000",
    "name": "Casarão (Instrumental + Speed Up) / KOBASHY & Møøn$ølly666",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 30
   },
@@ -149,8 +150,7 @@
    "id": "7520019336146552833",
    "name": "Red Dragon - Instrumental / Dudja",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -239,7 +239,7 @@
    "id": "7644749088827656193",
    "name": "compromise - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -305,8 +305,7 @@
    "id": "7502632355661940737",
    "name": "Cosmic Rhythm - 32 BIT Instrumental / Mou5ZyZZ & Psycanalise & Mou5EmO",
    "genres": [
-    "ELECTRONIC",
-    "TRANCE"
+    "ALL"
    ],
    "sec": 60
   },
@@ -330,7 +329,7 @@
    "id": "7473893327763736593",
    "name": "Cry Wolf - Instrumental / Dope Smoker",
    "genres": [
-    "METAL"
+    "ALL"
    ],
    "sec": 60
   },
@@ -445,7 +444,7 @@
    "id": "6773562211659941889",
    "name": "Let It Out - Instrumental Version / Sebastian Forslund",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 226
   },
@@ -461,7 +460,7 @@
    "id": "7436195190479816705",
    "name": "Lost (Instrumental) / Ghost In The Machine",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -493,7 +492,7 @@
    "id": "7643723263929124865",
    "name": "87 - Instrumental / Bizzy SlauGhter",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -550,7 +549,7 @@
    "id": "7651549647616149505",
    "name": "Vitamin (Instrumental) / LUMIN+US",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -574,7 +573,7 @@
    "id": "7555539957504231440",
    "name": "Fuck Your Feelings - Instrumental / Lamond",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -646,8 +645,7 @@
    "id": "7544530243253504016",
    "name": "STAY - Instrumental / MLLN",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -679,7 +677,7 @@
    "id": "7514632522955261969",
    "name": "Tip Toe Creepers - Instrumental / Dudja",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -712,7 +710,7 @@
    "id": "7244264164016867329",
    "name": "Our World (Upper Moons Demon Slayer) - Instrumental Version / None Like Joshua & Tyler Clark",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 52
   },
@@ -785,8 +783,7 @@
    "id": "7499747820896356368",
    "name": "幸せな花を咲かせていこう / Wonderful Flower",
    "genres": [
-    "POP",
-    "CHINESE_POP"
+    "ALL"
    ],
    "sec": 41
   },
@@ -802,7 +799,7 @@
    "id": "7494506228170835985",
    "name": "ピクニックしようよ / kimimi",
    "genres": [
-    "ALL"
+    "CHINESE_STYLE"
    ],
    "sec": 59
   },
@@ -810,7 +807,7 @@
    "id": "7478947357292824577",
    "name": "春風 / CopyA",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 59
   }
