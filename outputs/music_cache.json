@@ -21,7 +21,7 @@
    "id": "7581550304761464833",
    "name": "Ready For Glory - Instrumental / NROC",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -62,7 +62,7 @@
    "id": "7483771953657546753",
    "name": "Man Pong Khat - Instrumental / CinBawi",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -126,7 +126,8 @@
    "id": "7520019336146552833",
    "name": "Red Dragon - Instrumental / Dudja",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -175,7 +176,7 @@
    "id": "7514850560333596673",
    "name": "Music's Hittin' Harder - Instrumental / 16:9 krollo ✥",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -216,7 +217,7 @@
    "id": "7549022714490931201",
    "name": "All You Did Was Laugh - Instrumental With Chorus / Dudja",
    "genres": [
-    "ALL"
+    "R&B/SOUL"
    ],
    "sec": 236
   },
@@ -241,7 +242,7 @@
    "id": "6733573875671500802",
    "name": "Adios - Instrumental / TromatizMusic",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -323,7 +324,7 @@
    "id": "7005686625397114882",
    "name": "Sun of the Night VIP - Instrumental Version / Jyc Row",
    "genres": [
-    "ALL"
+    "NEW_AGE"
    ],
    "sec": 60
   },
@@ -389,7 +390,7 @@
    "id": "7369954634112256016",
    "name": "Kochana - Instrumental / Voy Anuszkiewicz",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 213
   },
@@ -437,7 +438,7 @@
    "id": "7644749088827656193",
    "name": "compromise - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -558,7 +559,7 @@
    "id": "7454654251102210065",
    "name": "What Have I Done - Instrumental / Sam Ock",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -582,7 +583,7 @@
    "id": "7522838079993432080",
    "name": "靠勢 - Instrumental / 存在証明 NO FACE NO REaLiTY",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -622,7 +623,7 @@
    "id": "7555539957504231440",
    "name": "Fuck Your Feelings - Instrumental / Lamond",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -695,7 +696,7 @@
    "id": "7574219947091380225",
    "name": "Room 101 - Instrumental / Chuck Daar",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -703,7 +704,7 @@
    "id": "6850021935208728589",
    "name": "一工一件 (Instrumental) / 王士榛",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -711,8 +712,7 @@
    "id": "6749799837316679682",
    "name": "Super Stardom (Instrumental) / Arkatech Beatz",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -736,7 +736,7 @@
    "id": "7418285744097953793",
    "name": "Devaneio (Instrumental) / Gabriel Vass",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 30
   },
@@ -760,7 +760,7 @@
    "id": "6733530476209768449",
    "name": "Dance Like a Monkey - Instrumental / The Zinghoppers!",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -785,7 +785,7 @@
    "id": "6985707087279949826",
    "name": "Sugar (Instrumental) / Ultra Beats",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
