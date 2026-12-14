@@ -62,7 +62,7 @@
    "id": "7543145068713314321",
    "name": "Daylight - Instrumental / Twisted Psykie",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -79,8 +79,7 @@
    "id": "7576695358953867265",
    "name": "vision - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -88,7 +87,7 @@
    "id": "6749799838080043009",
    "name": "Floaters (Instrumental) / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 195
   },
@@ -136,7 +135,7 @@
    "id": "6749807570380146690",
    "name": "Gun Powder - Instrumental / Arkatech Beatz",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -144,7 +143,7 @@
    "id": "6733576993251526658",
    "name": "Forever - Instrumental / TromatizMusic",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -169,7 +168,7 @@
    "id": "6749807613162031105",
    "name": "My Way - Instrumental / Arkatech Beatz",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -185,8 +184,7 @@
    "id": "7602252731416709136",
    "name": "This Is The Energy - Instrumental / Mou5EmO & Andrew Niman & Mou5ZyZZ",
    "genres": [
-    "ELECTRONIC",
-    "TRANCE"
+    "ALL"
    ],
    "sec": 525
   },
@@ -194,7 +192,7 @@
    "id": "6749807613224945666",
    "name": "Mobb Enemies - Instrumental / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -218,7 +216,7 @@
    "id": "6925944469627914241",
    "name": "A refreshing and passionate guitar instrumental(947900) / Masaomi",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 256
   },
@@ -234,7 +232,7 @@
    "id": "7514850560333596673",
    "name": "Music's Hittin' Harder - Instrumental / 16:9 krollo ✥",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -298,7 +296,8 @@
    "id": "6733575475358091266",
    "name": "Parano - Instrumental / TromatizMusic",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -438,7 +437,7 @@
    "id": "7106172793800099841",
    "name": "Cuphead: The Musical - Instrumental / Random Encounters",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -480,7 +479,7 @@
    "id": "7005686625397114882",
    "name": "Sun of the Night VIP - Instrumental Version / Jyc Row",
    "genres": [
-    "ALL"
+    "NEW_AGE"
    ],
    "sec": 60
   },
@@ -520,7 +519,7 @@
    "id": "7561996516786210817",
    "name": "Won't Say It To You - Instrumental / Missy Alcazar",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -537,7 +536,7 @@
    "id": "6873241601099974657",
    "name": "Psalm 36 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 60
   },
@@ -625,7 +624,7 @@
    "id": "7470984485069228048",
    "name": "Unseen - Instrumental / Then It Ends",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -689,7 +688,7 @@
    "id": "7436195190479816705",
    "name": "Lost (Instrumental) / Ghost In The Machine",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -721,7 +720,7 @@
    "id": "7643723263929124865",
    "name": "87 - Instrumental / Bizzy SlauGhter",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -737,7 +736,7 @@
    "id": "7643725361684039696",
    "name": "The Middle Path - Instrumental / Bizzy SlauGhter",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -761,7 +760,7 @@
    "id": "6817542277850728450",
    "name": "Strong instrumental song / Josh",
    "genres": [
-    "METAL"
+    "ALL"
    ],
    "sec": 37
   },
