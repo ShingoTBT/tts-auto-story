@@ -1,0 +1,10 @@
+{
+  "engine": "Google",
+  "voice": "Sulafat",
+  "reason": "",
+  "chars": 333,
+  "google_used_this_month": 40867,
+  "google_free_chars": 1000000,
+  "elevenlabs_remaining": 11267,
+  "elevenlabs_limit": 30000
+}
