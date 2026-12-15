@@ -21,7 +21,7 @@
    "id": "7464915820582504464",
    "name": "burberry covers - Instrumental / nottannercarlson",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 151
   },
@@ -37,7 +37,7 @@
    "id": "6749799838080043009",
    "name": "Floaters (Instrumental) / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 195
   },
@@ -61,7 +61,7 @@
    "id": "7483771953657546753",
    "name": "Man Pong Khat - Instrumental / CinBawi",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -78,7 +78,8 @@
    "id": "7602252731416709136",
    "name": "This Is The Energy - Instrumental / Mou5EmO & Andrew Niman & Mou5ZyZZ",
    "genres": [
-    "ALL"
+    "ELECTRONIC",
+    "TRANCE"
    ],
    "sec": 525
   },
@@ -86,7 +87,7 @@
    "id": "6749807613224945666",
    "name": "Mobb Enemies - Instrumental / Arkatech Beatz",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -94,7 +95,7 @@
    "id": "6773562211659941889",
    "name": "Let It Out - Instrumental Version / Sebastian Forslund",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 226
   },
@@ -102,7 +103,7 @@
    "id": "7059983440527788034",
    "name": "FIRE WORKS - Instrumental / Griotzoe",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 32
   },
@@ -161,7 +162,7 @@
    "id": "6732415370952443905",
    "name": "My Mom Wants Me to Get a Job, I Just Do What I Want - Instrumental / Netherfriends",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -209,7 +210,7 @@
    "id": "6873490751498487809",
    "name": "Guitar instrumental song rock(64480) / Rio T.",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 134
   },
@@ -306,7 +307,7 @@
    "id": "6733573875671500802",
    "name": "Adios - Instrumental / TromatizMusic",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -330,7 +331,7 @@
    "id": "7520882133436680209",
    "name": "Echoes of the Wild - Instrumental / Share The Light & DTO",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 292
   },
@@ -338,7 +339,7 @@
    "id": "7466083056932128769",
    "name": "Slo Mo - Instrumental / nottannercarlson",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -354,7 +355,8 @@
    "id": "6733575475358091266",
    "name": "Parano - Instrumental / TromatizMusic",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -362,7 +364,7 @@
    "id": "7280246514222499841",
    "name": "Sungguh Nyatanya Kau (Instrumental) / Stephen Erastus",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -445,7 +447,7 @@
    "id": "7371954553745066001",
    "name": "SILHOUETTE (INSTRUMENTAL + SLOWED) / TEMOTSU",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -461,7 +463,7 @@
    "id": "6800558606073759746",
    "name": "Slick - Instrumental / Ms. Toi",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -469,7 +471,7 @@
    "id": "6733567495904446465",
    "name": "Solitaire - Instrumental / TromatizMusic",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -519,7 +521,8 @@
    "id": "7520039676381251601",
    "name": "The Strangers - Instrumental / Dudja",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 60
   },
@@ -567,7 +570,7 @@
    "id": "7590587457314441233",
    "name": "face card - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -599,7 +602,7 @@
    "id": "6907044963679225858",
    "name": "May 31, 2020: World No Tobacco Day (Instrumental) / The Pissed Alpacas",
    "genres": [
-    "ALL"
+    "PUNK"
    ],
    "sec": 45
   },
@@ -607,7 +610,7 @@
    "id": "7574219947091380225",
    "name": "Room 101 - Instrumental / Chuck Daar",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -663,7 +666,7 @@
    "id": "7644749088827656193",
    "name": "compromise - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
