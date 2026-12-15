@@ -21,7 +21,7 @@
    "id": "7464915820582504464",
    "name": "burberry covers - Instrumental / nottannercarlson",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 151
   },
@@ -87,7 +87,7 @@
    "id": "6749807613224945666",
    "name": "Mobb Enemies - Instrumental / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -95,7 +95,7 @@
    "id": "6773562211659941889",
    "name": "Let It Out - Instrumental Version / Sebastian Forslund",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 226
   },
@@ -111,7 +111,7 @@
    "id": "7292463349462452226",
    "name": "Egoic - Instrumental / Earl Major",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -119,7 +119,7 @@
    "id": "7473893327763736593",
    "name": "Cry Wolf - Instrumental / Dope Smoker",
    "genres": [
-    "ALL"
+    "METAL"
    ],
    "sec": 60
   },
@@ -136,7 +136,8 @@
    "id": "7520019336146552833",
    "name": "Red Dragon - Instrumental / Dudja",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -144,8 +145,7 @@
    "id": "7576695358953867265",
    "name": "vision - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -209,7 +209,7 @@
    "id": "6873490751498487809",
    "name": "Guitar instrumental song rock(64480) / Rio T.",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 134
   },
@@ -226,7 +226,7 @@
    "id": "7665160955081295888",
    "name": "Primordial Spark - Instrumental / Forever Dawn",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -266,7 +266,7 @@
    "id": "6787946740638025730",
    "name": "Wrong - Instrumental / Dibyo & Sanjoy & Shiloh Dynasty",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -330,7 +330,7 @@
    "id": "7520882133436680209",
    "name": "Echoes of the Wild - Instrumental / Share The Light & DTO",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 292
   },
@@ -338,7 +338,7 @@
    "id": "7466083056932128769",
    "name": "Slo Mo - Instrumental / nottannercarlson",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -405,7 +405,7 @@
    "id": "7667376248796317697",
    "name": "We'll Look Back On This And Laugh - instrumental version / Spray",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -413,7 +413,7 @@
    "id": "7304021587870861313",
    "name": "Running Man (instrumentals) / Unruly Decree",
    "genres": [
-    "ALL"
+    "ALTERNATIVE/INDIE"
    ],
    "sec": 45
   },
@@ -462,7 +462,7 @@
    "id": "6800558606073759746",
    "name": "Slick - Instrumental / Ms. Toi",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -503,8 +503,7 @@
    "id": "6733574364869953537",
    "name": "Chargé - Instrumental / TromatizMusic",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -512,7 +511,7 @@
    "id": "7549022714490931201",
    "name": "All You Did Was Laugh - Instrumental With Chorus / Dudja",
    "genres": [
-    "R&B/SOUL"
+    "ALL"
    ],
    "sec": 236
   },
@@ -529,7 +528,7 @@
    "id": "7492495247655864337",
    "name": "The Spiritual Gifts Instrumental / Christopher Liam Rose",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -537,7 +536,7 @@
    "id": "7005686625397114882",
    "name": "Sun of the Night VIP - Instrumental Version / Jyc Row",
    "genres": [
-    "ALL"
+    "NEW_AGE"
    ],
    "sec": 60
   },
@@ -553,7 +552,7 @@
    "id": "7106172797193291778",
    "name": "You and Me: A Team Fortress 2 Song - Instrumental / Random Encounters",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -569,7 +568,7 @@
    "id": "7590587457314441233",
    "name": "face card - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -601,7 +600,7 @@
    "id": "6907044963679225858",
    "name": "May 31, 2020: World No Tobacco Day (Instrumental) / The Pissed Alpacas",
    "genres": [
-    "PUNK"
+    "ALL"
    ],
    "sec": 45
   },
@@ -625,7 +624,7 @@
    "id": "7369954634112256016",
    "name": "Kochana - Instrumental / Voy Anuszkiewicz",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 213
   },
@@ -689,7 +688,7 @@
    "id": "7534047910636406785",
    "name": "The Spiritual Rap Music Is Eternal Instrumental / Christopher Liam Rose",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 214
   },
@@ -714,7 +713,7 @@
    "id": "7554158691043575824",
    "name": "Got Dem Bitchez - Instrumental / Klee Magor",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -754,7 +753,7 @@
    "id": "7436195190479816705",
    "name": "Lost (Instrumental) / Ghost In The Machine",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -786,7 +785,7 @@
    "id": "6817512359557335041",
    "name": "The guitar instrumental that sad arpeggio is impressive / Long leg music",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 227
   },
@@ -802,7 +801,7 @@
    "id": "7641671911731480593",
    "name": "TRUE DANGER - INSTRUMENTAL / Muscle D",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 111
   },
@@ -810,7 +809,7 @@
    "id": "7643725361684039696",
    "name": "The Middle Path - Instrumental / Bizzy SlauGhter",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   }
