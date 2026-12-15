@@ -21,7 +21,7 @@
    "id": "7464915820582504464",
    "name": "burberry covers - Instrumental / nottannercarlson",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 151
   },
@@ -53,7 +53,7 @@
    "id": "7436195847455361041",
    "name": "Bad World (Instrumental) / Matt Stansberry & The Romance",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -61,7 +61,7 @@
    "id": "7483771953657546753",
    "name": "Man Pong Khat - Instrumental / CinBawi",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -127,8 +127,7 @@
    "id": "7658086630465914896",
    "name": "Confetti - Instrumental / Tomi Marfă & ASHU",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 58
   },
@@ -193,7 +192,7 @@
    "id": "6749807613162031105",
    "name": "My Way - Instrumental / Arkatech Beatz",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -266,7 +265,7 @@
    "id": "6787946740638025730",
    "name": "Wrong - Instrumental / Dibyo & Sanjoy & Shiloh Dynasty",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -298,7 +297,7 @@
    "id": "7555603911197952016",
    "name": "Watch Me - Instrumental Version / Amphabian",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -306,7 +305,7 @@
    "id": "6733573875671500802",
    "name": "Adios - Instrumental / TromatizMusic",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -322,7 +321,7 @@
    "id": "6709395906724104194",
    "name": "Hai Mera Dil - Instrumental / Anu Malik",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -346,7 +345,7 @@
    "id": "7522838079993432080",
    "name": "靠勢 - Instrumental / 存在証明 NO FACE NO REaLiTY",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -487,7 +486,7 @@
    "id": "7647767503774812176",
    "name": "gear - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -503,7 +502,8 @@
    "id": "6733574364869953537",
    "name": "Chargé - Instrumental / TromatizMusic",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -511,7 +511,7 @@
    "id": "7549022714490931201",
    "name": "All You Did Was Laugh - Instrumental With Chorus / Dudja",
    "genres": [
-    "ALL"
+    "R&B/SOUL"
    ],
    "sec": 236
   },
@@ -600,7 +600,7 @@
    "id": "6907044963679225858",
    "name": "May 31, 2020: World No Tobacco Day (Instrumental) / The Pissed Alpacas",
    "genres": [
-    "ALL"
+    "PUNK"
    ],
    "sec": 45
   },
@@ -608,7 +608,7 @@
    "id": "7574219947091380225",
    "name": "Room 101 - Instrumental / Chuck Daar",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -624,7 +624,7 @@
    "id": "7369954634112256016",
    "name": "Kochana - Instrumental / Voy Anuszkiewicz",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 213
   },
@@ -672,7 +672,7 @@
    "id": "7652550364407187473",
    "name": "A refreshing and catchy synth track (instrumental)(1716020) / musicabeats",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 130
   },
@@ -688,7 +688,7 @@
    "id": "7534047910636406785",
    "name": "The Spiritual Rap Music Is Eternal Instrumental / Christopher Liam Rose",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 214
   },
@@ -713,7 +713,7 @@
    "id": "7554158691043575824",
    "name": "Got Dem Bitchez - Instrumental / Klee Magor",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -809,7 +809,7 @@
    "id": "7643725361684039696",
    "name": "The Middle Path - Instrumental / Bizzy SlauGhter",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   }
