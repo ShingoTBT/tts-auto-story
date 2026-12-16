@@ -45,7 +45,7 @@
    "id": "7436195847455361041",
    "name": "Bad World (Instrumental) / Matt Stansberry & The Romance",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -61,8 +61,7 @@
    "id": "7602252731416709136",
    "name": "This Is The Energy - Instrumental / Mou5EmO & Andrew Niman & Mou5ZyZZ",
    "genres": [
-    "ELECTRONIC",
-    "TRANCE"
+    "ALL"
    ],
    "sec": 525
   },
@@ -78,7 +77,8 @@
    "id": "6749822989832865793",
    "name": "Gun Bussa - Instrumental / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -135,7 +135,7 @@
    "id": "6787946740638025730",
    "name": "Wrong - Instrumental / Dibyo & Sanjoy & Shiloh Dynasty",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -151,7 +151,7 @@
    "id": "7292463349462452226",
    "name": "Egoic - Instrumental / Earl Major",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -193,7 +193,7 @@
    "id": "7280246514222499841",
    "name": "Sungguh Nyatanya Kau (Instrumental) / Stephen Erastus",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 60
   },
@@ -242,7 +242,7 @@
    "id": "6733576993251526658",
    "name": "Forever - Instrumental / TromatizMusic",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -258,7 +258,7 @@
    "id": "6749807613162031105",
    "name": "My Way - Instrumental / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -373,7 +373,7 @@
    "id": "6873241601099974657",
    "name": "Psalm 36 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -429,7 +429,7 @@
    "id": "6709395906724104194",
    "name": "Hai Mera Dil - Instrumental / Anu Malik",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -445,7 +445,7 @@
    "id": "7520882133436680209",
    "name": "Echoes of the Wild - Instrumental / Share The Light & DTO",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 292
   },
@@ -527,7 +527,7 @@
    "id": "7647767503774812176",
    "name": "gear - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -560,7 +560,7 @@
    "id": "7005686625397114882",
    "name": "Sun of the Night VIP - Instrumental Version / Jyc Row",
    "genres": [
-    "ALL"
+    "NEW_AGE"
    ],
    "sec": 60
   },
@@ -568,8 +568,7 @@
    "id": "7520039676381251601",
    "name": "The Strangers - Instrumental / Dudja",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -577,7 +576,7 @@
    "id": "7557449686984067089",
    "name": "recover - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 117
   },
@@ -609,7 +608,7 @@
    "id": "7574219947091380225",
    "name": "Room 101 - Instrumental / Chuck Daar",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -625,8 +624,7 @@
    "id": "7502640473736628241",
    "name": "Cosmic Rhythm - Instrumental / Mou5ZyZZ & Psycanalise & Mou5EmO",
    "genres": [
-    "ELECTRONIC",
-    "TRANCE"
+    "ALL"
    ],
    "sec": 551
   },
@@ -642,7 +640,7 @@
    "id": "6911982040066607106",
    "name": "Sousou - Instrumental / Ultra Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -682,7 +680,7 @@
    "id": "7503644624842868737",
    "name": "once again - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 120
   },
@@ -706,7 +704,7 @@
    "id": "6850112108701419522",
    "name": "Battle scene/Rock guitar instrumental(836320) / だて丸",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 72
   },
@@ -714,7 +712,7 @@
    "id": "6817448876971132930",
    "name": "Refreshing instrumental with excitement 2 / Takashi Ito",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 183
   },
@@ -722,7 +720,7 @@
    "id": "6733568708137977857",
    "name": "Ma Fille - Instrumental / TromatizMusic",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -730,7 +728,7 @@
    "id": "7365575276291754000",
    "name": "Casarão (Instrumental + Speed Up) / KOBASHY & Møøn$ølly666",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 30
   },
