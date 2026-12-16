@@ -21,7 +21,7 @@
    "id": "7464915820582504464",
    "name": "burberry covers - Instrumental / nottannercarlson",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 151
   },
@@ -53,7 +53,7 @@
    "id": "6749799838080043009",
    "name": "Floaters (Instrumental) / Arkatech Beatz",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 195
   },
@@ -111,7 +111,7 @@
    "id": "6773562211659941889",
    "name": "Let It Out - Instrumental Version / Sebastian Forslund",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 226
   },
@@ -136,7 +136,7 @@
    "id": "6787946740638025730",
    "name": "Wrong - Instrumental / Dibyo & Sanjoy & Shiloh Dynasty",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -144,7 +144,7 @@
    "id": "7059983440527788034",
    "name": "FIRE WORKS - Instrumental / Griotzoe",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 32
   },
@@ -177,7 +177,7 @@
    "id": "7522838079993432080",
    "name": "靠勢 - Instrumental / 存在証明 NO FACE NO REaLiTY",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -210,7 +210,8 @@
    "id": "7576695358953867265",
    "name": "vision - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 60
   },
@@ -242,7 +243,7 @@
    "id": "6733576993251526658",
    "name": "Forever - Instrumental / TromatizMusic",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -258,7 +259,7 @@
    "id": "6749807613162031105",
    "name": "My Way - Instrumental / Arkatech Beatz",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -340,7 +341,7 @@
    "id": "6925944469627914241",
    "name": "A refreshing and passionate guitar instrumental(947900) / Masaomi",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 256
   },
@@ -429,7 +430,7 @@
    "id": "6709395906724104194",
    "name": "Hai Mera Dil - Instrumental / Anu Malik",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -445,7 +446,7 @@
    "id": "7520882133436680209",
    "name": "Echoes of the Wild - Instrumental / Share The Light & DTO",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 292
   },
@@ -453,8 +454,7 @@
    "id": "6733575475358091266",
    "name": "Parano - Instrumental / TromatizMusic",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -478,7 +478,7 @@
    "id": "7590587457314441233",
    "name": "face card - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -502,7 +502,7 @@
    "id": "6800558606073759746",
    "name": "Slick - Instrumental / Ms. Toi",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -568,8 +568,7 @@
    "id": "7520039676381251601",
    "name": "The Strangers - Instrumental / Dudja",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -577,7 +576,7 @@
    "id": "7557449686984067089",
    "name": "recover - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 117
   },
@@ -609,7 +608,7 @@
    "id": "7574219947091380225",
    "name": "Room 101 - Instrumental / Chuck Daar",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -738,7 +737,7 @@
    "id": "7644749088827656193",
    "name": "compromise - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -754,7 +753,7 @@
    "id": "7652550364407187473",
    "name": "A refreshing and catchy synth track (instrumental)(1716020) / musicabeats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 130
   },
@@ -795,7 +794,7 @@
    "id": "7514036160529254416",
    "name": "Walay Rason - Piano Instrumental / Adonis Melencion",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -803,7 +802,7 @@
    "id": "6906954772578846721",
    "name": "Piano with a sense of speed [instrumental band style](933574) / バターサンド",
    "genres": [
-    "JAZZ"
+    "ALL"
    ],
    "sec": 40
   },
