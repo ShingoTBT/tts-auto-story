@@ -5,8 +5,7 @@
    "id": "7566224383040309249",
    "name": "Man Down - Instrumental / Emilio Myles",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 176
   },
@@ -22,7 +21,7 @@
    "id": "7561996516786210817",
    "name": "Won't Say It To You - Instrumental / Missy Alcazar",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -86,8 +85,7 @@
    "id": "7502640473736628241",
    "name": "Cosmic Rhythm - Instrumental / Mou5ZyZZ & Psycanalise & Mou5EmO",
    "genres": [
-    "ELECTRONIC",
-    "TRANCE"
+    "ALL"
    ],
    "sec": 551
   },
@@ -127,7 +125,7 @@
    "id": "7665160955081295888",
    "name": "Primordial Spark - Instrumental / Forever Dawn",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -159,7 +157,8 @@
    "id": "6749799837316679682",
    "name": "Super Stardom (Instrumental) / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -167,7 +166,7 @@
    "id": "7280246514222499841",
    "name": "Sungguh Nyatanya Kau (Instrumental) / Stephen Erastus",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -241,7 +240,7 @@
    "id": "7506173586219255809",
    "name": "Kolazh me Instrumentale - Live / Lisi Elbasanit",
    "genres": [
-    "ALL"
+    "FOLK"
    ],
    "sec": 637
   },
@@ -273,7 +272,8 @@
    "id": "7517493612566497281",
    "name": "Open My Eyes - Instrumental / Mou5EmO & Andrew Niman & Mou5ZyZZ",
    "genres": [
-    "ALL"
+    "ELECTRONIC",
+    "TRANCE"
    ],
    "sec": 60
   },
@@ -346,7 +346,7 @@
    "id": "7657970147118221329",
    "name": "Try - Instrumental / NROC",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -404,7 +404,7 @@
    "id": "7436195847455361041",
    "name": "Bad World (Instrumental) / Matt Stansberry & The Romance",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -453,7 +453,7 @@
    "id": "7584811630560249857",
    "name": "The Spiritual Star Instrumental / Christopher Liam Rose",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -774,7 +774,7 @@
    "id": "7590587457314441233",
    "name": "face card - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -808,7 +808,7 @@
    "id": "6761257956345382913",
    "name": "Le Croque-Mitaine - Instrumental / Magoyond",
    "genres": [
-    "METAL"
+    "ALL"
    ],
    "sec": 60
   },
