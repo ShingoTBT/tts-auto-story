@@ -22,7 +22,7 @@
    "id": "7561996516786210817",
    "name": "Won't Say It To You - Instrumental / Missy Alcazar",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -46,7 +46,7 @@
    "id": "7636661721622480912",
    "name": "Bisan Asa Ko Moadto - Piano Instrumental / Lansang Ug Dugo",
    "genres": [
-    "JAZZ"
+    "ALL"
    ],
    "sec": 60
   },
@@ -62,7 +62,7 @@
    "id": "7667376248796317697",
    "name": "We'll Look Back On This And Laugh - instrumental version / Spray",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -70,7 +70,7 @@
    "id": "7106172797193291778",
    "name": "You and Me: A Team Fortress 2 Song - Instrumental / Random Encounters",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -159,8 +159,7 @@
    "id": "6749799837316679682",
    "name": "Super Stardom (Instrumental) / Arkatech Beatz",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -331,7 +330,7 @@
    "id": "7218852941065783297",
    "name": "Tranquility (Instrumental) / Another Brick",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -593,7 +592,8 @@
    "id": "7566224635664369665",
    "name": "All Night - Instrumental / Emilio Myles",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 60
   },
@@ -668,7 +668,7 @@
    "id": "7292463349462452226",
    "name": "Egoic - Instrumental / Earl Major",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -710,7 +710,7 @@
    "id": "6907277222799280129",
    "name": "Piano instrumental that feels gentle nostalgia(895543) / appolo monomania",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 67
   },
@@ -750,7 +750,7 @@
    "id": "6749807613162031105",
    "name": "My Way - Instrumental / Arkatech Beatz",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -758,7 +758,7 @@
    "id": "6733576993251526658",
    "name": "Forever - Instrumental / TromatizMusic",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -774,7 +774,7 @@
    "id": "7590587457314441233",
    "name": "face card - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
