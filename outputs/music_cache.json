@@ -30,7 +30,8 @@
    "id": "7566224383040309249",
    "name": "Man Down - Instrumental / Emilio Myles",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 176
   },
@@ -54,7 +55,7 @@
    "id": "7371954553745066001",
    "name": "SILHOUETTE (INSTRUMENTAL + SLOWED) / TEMOTSU",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -70,7 +71,7 @@
    "id": "6817448876971132930",
    "name": "Refreshing instrumental with excitement 2 / Takashi Ito",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 183
   },
@@ -323,7 +324,7 @@
    "id": "6739928357057611777",
    "name": "To You - Instrumental / Mr. Hong",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 256
   },
@@ -390,7 +391,7 @@
    "id": "6733526660659808257",
    "name": "Can You Dance the Freeze Game? - Instrumental / The Zinghoppers!",
    "genres": [
-    "ALL"
+    "CHILDHOOD"
    ],
    "sec": 60
   },
@@ -407,7 +408,7 @@
    "id": "7106172797193291778",
    "name": "You and Me: A Team Fortress 2 Song - Instrumental / Random Encounters",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -627,8 +628,7 @@
    "id": "6964526329744066561",
    "name": "Summer Days (Instrumental Long Version)(1021324) / Sushi Records",
    "genres": [
-    "ELECTRONIC",
-    "TROPICAL_HOUSE"
+    "ALL"
    ],
    "sec": 133
   },
@@ -668,7 +668,7 @@
    "id": "6873241597962618882",
    "name": "Psalm 25 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -724,7 +724,7 @@
    "id": "7543145068713314321",
    "name": "Daylight - Instrumental / Twisted Psykie",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -765,7 +765,7 @@
    "id": "6749799838080043009",
    "name": "Floaters (Instrumental) / Arkatech Beatz",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 195
   },
@@ -773,8 +773,7 @@
    "id": "6749822989832865793",
    "name": "Gun Bussa - Instrumental / Arkatech Beatz",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -782,7 +781,7 @@
    "id": "7483771953657546753",
    "name": "Man Pong Khat - Instrumental / CinBawi",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -806,7 +805,7 @@
    "id": "7590587457314441233",
    "name": "face card - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -814,8 +813,7 @@
    "id": "7658086630465914896",
    "name": "Confetti - Instrumental / Tomi Marfă & ASHU",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 58
   }
