@@ -63,7 +63,7 @@
    "id": "6873241601099974657",
    "name": "Psalm 36 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -87,7 +87,7 @@
    "id": "7534047910636406785",
    "name": "The Spiritual Rap Music Is Eternal Instrumental / Christopher Liam Rose",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 214
   },
@@ -120,7 +120,7 @@
    "id": "7514036160529254416",
    "name": "Walay Rason - Piano Instrumental / Adonis Melencion",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -210,7 +210,8 @@
    "id": "7497492133575870465",
    "name": "FELT IT - Instrumental / BEATS BY EMB FLAME",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -242,7 +243,7 @@
    "id": "7581535749633230864",
    "name": "Walking Down The Street - Instrumental / NROC",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -398,7 +399,8 @@
    "id": "7511844528723068945",
    "name": "good counsel - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 172
   },
@@ -406,7 +408,7 @@
    "id": "7106172797193291778",
    "name": "You and Me: A Team Fortress 2 Song - Instrumental / Random Encounters",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -463,7 +465,7 @@
    "id": "6873241599862638593",
    "name": "Psalm 29 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "DEVOTIONAL"
+    "ALL"
    ],
    "sec": 60
   },
@@ -496,7 +498,7 @@
    "id": "6873241598658873345",
    "name": "Psalm 40 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -593,7 +595,7 @@
    "id": "7280246514222499841",
    "name": "Sungguh Nyatanya Kau (Instrumental) / Stephen Erastus",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -667,7 +669,7 @@
    "id": "6873241597962618882",
    "name": "Psalm 25 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -723,7 +725,7 @@
    "id": "7543145068713314321",
    "name": "Daylight - Instrumental / Twisted Psykie",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -797,7 +799,7 @@
    "id": "7276948372857735169",
    "name": "Teka Teka - (instrumental) / Ace of Spades",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
