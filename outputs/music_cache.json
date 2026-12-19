@@ -30,8 +30,7 @@
    "id": "7566224383040309249",
    "name": "Man Down - Instrumental / Emilio Myles",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 176
   },
@@ -71,7 +70,7 @@
    "id": "6817448876971132930",
    "name": "Refreshing instrumental with excitement 2 / Takashi Ito",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 183
   },
@@ -120,7 +119,7 @@
    "id": "7514036160529254416",
    "name": "Walay Rason - Piano Instrumental / Adonis Melencion",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 60
   },
@@ -161,7 +160,8 @@
    "id": "6749807567716747266",
    "name": "Fly High - Instrumental / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -390,7 +390,7 @@
    "id": "6733526660659808257",
    "name": "Can You Dance the Freeze Game? - Instrumental / The Zinghoppers!",
    "genres": [
-    "CHILDHOOD"
+    "ALL"
    ],
    "sec": 60
   },
@@ -448,7 +448,7 @@
    "id": "6969067771569113090",
    "name": "Senpai Notice Me: A Yandere Simulator Musical - Instrumental / Random Encounters",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -569,7 +569,7 @@
    "id": "7522838079993432080",
    "name": "靠勢 - Instrumental / 存在証明 NO FACE NO REaLiTY",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -577,7 +577,7 @@
    "id": "7572372978593024016",
    "name": "好好呼吸 (Instrumental) / BGM",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -636,7 +636,7 @@
    "id": "7256153006020970498",
    "name": "Instrumental My Life / DegeBeats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 59
   },
@@ -700,7 +700,7 @@
    "id": "7657970147118221329",
    "name": "Try - Instrumental / NROC",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -724,7 +724,7 @@
    "id": "7543145068713314321",
    "name": "Daylight - Instrumental / Twisted Psykie",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -741,7 +741,7 @@
    "id": "7436195847455361041",
    "name": "Bad World (Instrumental) / Matt Stansberry & The Romance",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -749,7 +749,7 @@
    "id": "7464915820582504464",
    "name": "burberry covers - Instrumental / nottannercarlson",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 151
   },
@@ -806,7 +806,7 @@
    "id": "7590587457314441233",
    "name": "face card - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
