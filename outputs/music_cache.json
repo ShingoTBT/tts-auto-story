@@ -1,5 +1,5 @@
 {
- "saved_at": "2026-12-18",
+ "saved_at": "2026-12-19",
  "tracks": [
   {
    "id": "7311701788750940162",
@@ -55,7 +55,7 @@
    "id": "7371954553745066001",
    "name": "SILHOUETTE (INSTRUMENTAL + SLOWED) / TEMOTSU",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -87,7 +87,7 @@
    "id": "7534047910636406785",
    "name": "The Spiritual Rap Music Is Eternal Instrumental / Christopher Liam Rose",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 214
   },
@@ -210,8 +210,7 @@
    "id": "7497492133575870465",
    "name": "FELT IT - Instrumental / BEATS BY EMB FLAME",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -219,7 +218,7 @@
    "id": "7494191188967966736",
    "name": "Triangle (Inst.) / Danbi (단비)",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 60
   },
@@ -243,7 +242,7 @@
    "id": "7581535749633230864",
    "name": "Walking Down The Street - Instrumental / NROC",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -340,7 +339,7 @@
    "id": "7667376248796317697",
    "name": "We'll Look Back On This And Laugh - instrumental version / Spray",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -383,7 +382,7 @@
    "id": "7510295174360090640",
    "name": "Drip Drop - Instrumental / CALL​ ME​ WINNER",
    "genres": [
-    "ALL"
+    "ALTERNATIVE/INDIE"
    ],
    "sec": 60
   },
@@ -399,8 +398,7 @@
    "id": "7511844528723068945",
    "name": "good counsel - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 172
   },
@@ -441,7 +439,7 @@
    "id": "6991945594050725889",
    "name": "Muted Instrumentalist / DJ BAI",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -514,7 +512,7 @@
    "id": "6761257956345382913",
    "name": "Le Croque-Mitaine - Instrumental / Magoyond",
    "genres": [
-    "ALL"
+    "METAL"
    ],
    "sec": 60
   },
@@ -538,7 +536,7 @@
    "id": "7665160955081295888",
    "name": "Primordial Spark - Instrumental / Forever Dawn",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -628,7 +626,8 @@
    "id": "6964526329744066561",
    "name": "Summer Days (Instrumental Long Version)(1021324) / Sushi Records",
    "genres": [
-    "ALL"
+    "ELECTRONIC",
+    "TROPICAL_HOUSE"
    ],
    "sec": 133
   },
@@ -741,7 +740,7 @@
    "id": "7436195847455361041",
    "name": "Bad World (Instrumental) / Matt Stansberry & The Romance",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -757,7 +756,7 @@
    "id": "6773562211659941889",
    "name": "Let It Out - Instrumental Version / Sebastian Forslund",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 226
   },
