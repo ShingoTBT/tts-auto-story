@@ -87,8 +87,7 @@
    "id": "6749807567716747266",
    "name": "Fly High - Instrumental / Arkatech Beatz",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -294,7 +293,7 @@
    "id": "7510295174360090640",
    "name": "Drip Drop - Instrumental / CALL​ ME​ WINNER",
    "genres": [
-    "ALL"
+    "ALTERNATIVE/INDIE"
    ],
    "sec": 60
   },
@@ -319,7 +318,8 @@
    "id": "7604325958233819152",
    "name": "JAWBONE II - Instrumental / Jay Bizzze",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -343,7 +343,7 @@
    "id": "6969067771569113090",
    "name": "Senpai Notice Me: A Yandere Simulator Musical - Instrumental / Random Encounters",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -391,7 +391,7 @@
    "id": "7534042714561923089",
    "name": "Spiritual Jesus Christ & God Instrumental / Christopher Liam Rose",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -456,7 +456,7 @@
    "id": "7041746504914061313",
    "name": "Psalm 91 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 60
   },
@@ -504,7 +504,7 @@
    "id": "7561996516786210817",
    "name": "Won't Say It To You - Instrumental / Missy Alcazar",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -520,7 +520,7 @@
    "id": "7465236811788077072",
    "name": "wrong cues - Instrumental / nottannercarlson",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -577,7 +577,7 @@
    "id": "7636661721622480912",
    "name": "Bisan Asa Ko Moadto - Piano Instrumental / Lansang Ug Dugo",
    "genres": [
-    "JAZZ"
+    "ALL"
    ],
    "sec": 60
   },
@@ -593,7 +593,7 @@
    "id": "7587294441867347984",
    "name": "Life Aftershot - Instrumental / Mr. Lee",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -618,7 +618,7 @@
    "id": "7106172797193291778",
    "name": "You and Me: A Team Fortress 2 Song - Instrumental / Random Encounters",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -674,7 +674,7 @@
    "id": "7218852941065783297",
    "name": "Tranquility (Instrumental) / Another Brick",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -765,7 +765,7 @@
    "id": "7454629760867878928",
    "name": "Can I Have the Day With You - Instrumental / Sam Ock",
    "genres": [
-    "ALL"
+    "FOLK"
    ],
    "sec": 60
   },
@@ -797,7 +797,7 @@
    "id": "7590587457314441233",
    "name": "face card - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -813,7 +813,7 @@
    "id": "7023283005242378242",
    "name": "Horses (Instrumental) / Franc Cinelli",
    "genres": [
-    "ALL"
+    "FOLK"
    ],
    "sec": 60
   }
