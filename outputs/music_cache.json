@@ -14,7 +14,7 @@
    "id": "7503644624842868737",
    "name": "once again - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 120
   },
@@ -294,7 +294,7 @@
    "id": "7510295174360090640",
    "name": "Drip Drop - Instrumental / CALL​ ME​ WINNER",
    "genres": [
-    "ALTERNATIVE/INDIE"
+    "ALL"
    ],
    "sec": 60
   },
@@ -319,8 +319,7 @@
    "id": "7604325958233819152",
    "name": "JAWBONE II - Instrumental / Jay Bizzze",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -392,7 +391,7 @@
    "id": "7534042714561923089",
    "name": "Spiritual Jesus Christ & God Instrumental / Christopher Liam Rose",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -457,7 +456,7 @@
    "id": "7041746504914061313",
    "name": "Psalm 91 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -594,7 +593,7 @@
    "id": "7587294441867347984",
    "name": "Life Aftershot - Instrumental / Mr. Lee",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -611,7 +610,7 @@
    "id": "7590487680855033872",
    "name": "Heartbeat - Instrumental / Spice Boyz",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -675,7 +674,7 @@
    "id": "7218852941065783297",
    "name": "Tranquility (Instrumental) / Another Brick",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -733,7 +732,8 @@
    "id": "7140416773425203202",
    "name": "ZelDa - Instrumental / Eddy Giaguaro aka Sensi Skunk",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 60
   },
@@ -765,7 +765,7 @@
    "id": "7454629760867878928",
    "name": "Can I Have the Day With You - Instrumental / Sam Ock",
    "genres": [
-    "FOLK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -773,8 +773,7 @@
    "id": "6964526329744066561",
    "name": "Summer Days (Instrumental Long Version)(1021324) / Sushi Records",
    "genres": [
-    "ELECTRONIC",
-    "TROPICAL_HOUSE"
+    "ALL"
    ],
    "sec": 133
   },
@@ -782,7 +781,7 @@
    "id": "7593970470983469057",
    "name": "OKIKE - INSTRUMENTAL / MiLes Ethereal",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -798,7 +797,7 @@
    "id": "7590587457314441233",
    "name": "face card - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -806,7 +805,7 @@
    "id": "6749807613224945666",
    "name": "Mobb Enemies - Instrumental / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -814,7 +813,7 @@
    "id": "7023283005242378242",
    "name": "Horses (Instrumental) / Franc Cinelli",
    "genres": [
-    "FOLK"
+    "ALL"
    ],
    "sec": 60
   }
