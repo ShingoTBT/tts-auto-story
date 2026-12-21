@@ -14,7 +14,8 @@
    "id": "6749807567716747266",
    "name": "Fly High - Instrumental / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -39,7 +40,7 @@
    "id": "7195582831496529922",
    "name": "The Plug Randy - Instrumental / Dbagzonthebeat",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 219
   },
@@ -72,7 +73,7 @@
    "id": "7539916621613516817",
    "name": "Forever be mine - Gunnaa forever be mine instrumental / Daxzeal",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -112,7 +113,7 @@
    "id": "7494191188967966736",
    "name": "Triangle (Inst.) / Danbi (단비)",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 60
   },
@@ -210,7 +211,8 @@
    "id": "7519402717346252801",
    "name": "The Exorcist (Instrumental) / Dudja",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -235,7 +237,7 @@
    "id": "7510295174360090640",
    "name": "Drip Drop - Instrumental / CALL​ ME​ WINNER",
    "genres": [
-    "ALL"
+    "ALTERNATIVE/INDIE"
    ],
    "sec": 60
   },
@@ -278,7 +280,7 @@
    "id": "7597691458119862288",
    "name": "Price of Breathing - Instrumental / Mind D Ark & FloPaque",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -415,7 +417,7 @@
    "id": "7514036160529254416",
    "name": "Walay Rason - Piano Instrumental / Adonis Melencion",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -423,7 +425,7 @@
    "id": "6817344245649639426",
    "name": "Passionate hardcore guitar instrumental songs / White  Hydrangea",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 202
   },
@@ -439,7 +441,7 @@
    "id": "7534047910636406785",
    "name": "The Spiritual Rap Music Is Eternal Instrumental / Christopher Liam Rose",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 214
   },
@@ -471,7 +473,7 @@
    "id": "7587294441867347984",
    "name": "Life Aftershot - Instrumental / Mr. Lee",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -504,7 +506,7 @@
    "id": "6906954772578846721",
    "name": "Piano with a sense of speed [instrumental band style](933574) / バターサンド",
    "genres": [
-    "ALL"
+    "JAZZ"
    ],
    "sec": 40
   },
@@ -512,7 +514,7 @@
    "id": "6969067771569113090",
    "name": "Senpai Notice Me: A Yandere Simulator Musical - Instrumental / Random Encounters",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -520,7 +522,7 @@
    "id": "7311701788750940162",
    "name": "Never Forget You (instrumental) / Mylano's",
    "genres": [
-    "R&B/SOUL"
+    "ALL"
    ],
    "sec": 32
   },
@@ -642,7 +644,7 @@
    "id": "6798329363214370817",
    "name": "Flavor of the Day (Tribute Version) - Instrumental Version / Sam Shore",
    "genres": [
-    "COUNTRY"
+    "ALL"
    ],
    "sec": 60
   },
@@ -667,7 +669,7 @@
    "id": "7106172797193291778",
    "name": "You and Me: A Team Fortress 2 Song - Instrumental / Random Encounters",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -683,7 +685,7 @@
    "id": "7636661721622480912",
    "name": "Bisan Asa Ko Moadto - Piano Instrumental / Lansang Ug Dugo",
    "genres": [
-    "JAZZ"
+    "ALL"
    ],
    "sec": 60
   },
@@ -749,7 +751,7 @@
    "id": "7606156163558574107",
    "name": "All I Want - Instrumental / The Scally Brothers",
    "genres": [
-    "DEVOTIONAL"
+    "ALL"
    ],
    "sec": 60
   },
@@ -781,7 +783,7 @@
    "id": "7522838079993432080",
    "name": "靠勢 - Instrumental / 存在証明 NO FACE NO REaLiTY",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -805,8 +807,7 @@
    "id": "6887596342772762625",
    "name": "Heavy Heart (So Innocent) [Instrumental] / Tony Thriller",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
