@@ -113,7 +113,7 @@
    "id": "7584449931563829249",
    "name": "He Lives In Me - Instrumental Version / Santonio",
    "genres": [
-    "DEVOTIONAL"
+    "ALL"
    ],
    "sec": 60
   },
@@ -214,7 +214,7 @@
    "id": "7520255601877649409",
    "name": "No One Like You - Instrumental / I'm Blvke & Maya Mikity",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 173
   },
@@ -222,7 +222,7 @@
    "id": "7510295174360090640",
    "name": "Drip Drop - Instrumental / CALL​ ME​ WINNER",
    "genres": [
-    "ALTERNATIVE/INDIE"
+    "ALL"
    ],
    "sec": 60
   },
@@ -254,7 +254,7 @@
    "id": "6873241599862638593",
    "name": "Psalm 29 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "DEVOTIONAL"
+    "ALL"
    ],
    "sec": 60
   },
@@ -400,8 +400,7 @@
    "id": "7580930537503590417",
    "name": "settles - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -409,7 +408,7 @@
    "id": "7533384282786744336",
    "name": "Spiritually Helping Other People Instrumental / Christopher Liam Rose",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -441,7 +440,8 @@
    "id": "7223731862924527617",
    "name": "Ride the Rails (Instrumental) / Rory Sullivan",
    "genres": [
-    "ALL"
+    "FOLK",
+    "INDIE_FOLK"
    ],
    "sec": 52
   },
@@ -457,7 +457,7 @@
    "id": "7514036160529254416",
    "name": "Walay Rason - Piano Instrumental / Adonis Melencion",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -579,7 +579,7 @@
    "id": "7311701788750940162",
    "name": "Never Forget You (instrumental) / Mylano's",
    "genres": [
-    "ALL"
+    "R&B/SOUL"
    ],
    "sec": 32
   },
@@ -637,7 +637,7 @@
    "id": "7561996516786210817",
    "name": "Won't Say It To You - Instrumental / Missy Alcazar",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -669,7 +669,7 @@
    "id": "6991945594050725889",
    "name": "Muted Instrumentalist / DJ BAI",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -727,7 +727,7 @@
    "id": "7106172797193291778",
    "name": "You and Me: A Team Fortress 2 Song - Instrumental / Random Encounters",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -775,7 +775,7 @@
    "id": "7522444426889152529",
    "name": "Quest - Instrumental / Karthik",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -815,7 +815,7 @@
    "id": "7659778649898944528",
    "name": "Line Up Sit Down - Instrumental / Patty Shukla",
    "genres": [
-    "CHILDHOOD"
+    "ALL"
    ],
    "sec": 60
   }
