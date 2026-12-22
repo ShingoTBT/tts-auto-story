@@ -1,0 +1,10 @@
+{
+  "engine": "Google",
+  "voice": "Zubenelgenubi",
+  "reason": "ElevenLabs の残りが足りない(残り726字・必要985字)",
+  "chars": 491,
+  "google_used_this_month": 64640,
+  "google_free_chars": 1000000,
+  "elevenlabs_remaining": 726,
+  "elevenlabs_limit": 30000
+}
