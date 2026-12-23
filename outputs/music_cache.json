@@ -80,7 +80,7 @@
    "id": "6739928357057611777",
    "name": "To You - Instrumental / Mr. Hong",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 256
   },
@@ -144,7 +144,7 @@
    "id": "7506173586219255809",
    "name": "Kolazh me Instrumentale - Live / Lisi Elbasanit",
    "genres": [
-    "ALL"
+    "FOLK"
    ],
    "sec": 637
   },
@@ -283,8 +283,7 @@
    "id": "7270262943244257282",
    "name": "Big Moody (Smai Tawi) (Sped Up Version) - Instrumental Version / King Sis",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -332,7 +331,8 @@
    "id": "6749807567716747266",
    "name": "Fly High - Instrumental / Arkatech Beatz",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -374,7 +374,7 @@
    "id": "7587294441867347984",
    "name": "Life Aftershot - Instrumental / Mr. Lee",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -532,7 +532,7 @@
    "id": "7514036160529254416",
    "name": "Walay Rason - Piano Instrumental / Adonis Melencion",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -556,7 +556,7 @@
    "id": "6733526660659808257",
    "name": "Can You Dance the Freeze Game? - Instrumental / The Zinghoppers!",
    "genres": [
-    "CHILDHOOD"
+    "ALL"
    ],
    "sec": 60
   },
@@ -597,7 +597,7 @@
    "id": "6906954772578846721",
    "name": "Piano with a sense of speed [instrumental band style](933574) / バターサンド",
    "genres": [
-    "ALL"
+    "JAZZ"
    ],
    "sec": 40
   },
@@ -605,7 +605,7 @@
    "id": "6969067771569113090",
    "name": "Senpai Notice Me: A Yandere Simulator Musical - Instrumental / Random Encounters",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -677,7 +677,7 @@
    "id": "7520070619158988801",
    "name": "Afternoon Instrumental / Marko Topa",
    "genres": [
-    "FOLK"
+    "ALL"
    ],
    "sec": 139
   },
@@ -725,7 +725,7 @@
    "id": "6991945594050725889",
    "name": "Muted Instrumentalist / DJ BAI",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -757,7 +757,7 @@
    "id": "6899649072064366593",
    "name": "Captain Toad the Musical - Instrumental / Random Encounters",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
