@@ -80,7 +80,7 @@
    "id": "6739928357057611777",
    "name": "To You - Instrumental / Mr. Hong",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 256
   },
@@ -235,7 +235,7 @@
    "id": "7520209192239532048",
    "name": "Shine for me Instrumental / Marko Topa",
    "genres": [
-    "ALL"
+    "FOLK"
    ],
    "sec": 135
   },
@@ -324,7 +324,7 @@
    "id": "7468723885053134864",
    "name": "Make A Friend - Instrumental / Divinity Roxx & Divi Roxx Kids",
    "genres": [
-    "ALL"
+    "CHILDHOOD"
    ],
    "sec": 60
   },
@@ -332,8 +332,7 @@
    "id": "6749807567716747266",
    "name": "Fly High - Instrumental / Arkatech Beatz",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -357,7 +356,8 @@
    "id": "7539398723391195152",
    "name": "Moments Wit You - Instrumental / NROC",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 60
   },
@@ -374,7 +374,7 @@
    "id": "7587294441867347984",
    "name": "Life Aftershot - Instrumental / Mr. Lee",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -597,7 +597,7 @@
    "id": "6906954772578846721",
    "name": "Piano with a sense of speed [instrumental band style](933574) / バターサンド",
    "genres": [
-    "JAZZ"
+    "ALL"
    ],
    "sec": 40
   },
@@ -621,7 +621,7 @@
    "id": "7441404996732979201",
    "name": "BATTLEGROUND - INSTRUMENTAL / ALEX",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -709,8 +709,7 @@
    "id": "7566224383040309249",
    "name": "Man Down - Instrumental / Emilio Myles",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 176
   },
@@ -718,7 +717,7 @@
    "id": "7304021587870861313",
    "name": "Running Man (instrumentals) / Unruly Decree",
    "genres": [
-    "ALL"
+    "ALTERNATIVE/INDIE"
    ],
    "sec": 45
   },
@@ -742,7 +741,7 @@
    "id": "7371954553745066001",
    "name": "SILHOUETTE (INSTRUMENTAL + SLOWED) / TEMOTSU",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
