@@ -161,7 +161,7 @@
    "id": "7256153006020970498",
    "name": "Instrumental My Life / DegeBeats",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 59
   },
@@ -169,7 +169,7 @@
    "id": "7506173586219255809",
    "name": "Kolazh me Instrumentale - Live / Lisi Elbasanit",
    "genres": [
-    "FOLK"
+    "ALL"
    ],
    "sec": 637
   },
@@ -177,7 +177,7 @@
    "id": "6732414224162621442",
    "name": "I Got It All - Instrumental / Netherfriends",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -316,8 +316,7 @@
    "id": "7223731862924527617",
    "name": "Ride the Rails (Instrumental) / Rory Sullivan",
    "genres": [
-    "FOLK",
-    "INDIE_FOLK"
+    "ALL"
    ],
    "sec": 52
   },
@@ -349,8 +348,7 @@
    "id": "7140416773425203202",
    "name": "ZelDa - Instrumental / Eddy Giaguaro aka Sensi Skunk",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -390,8 +388,7 @@
    "id": "7606602272600295425",
    "name": "Mama Said - Instrumental / King Scarz",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -399,7 +396,7 @@
    "id": "7611292955198474256",
    "name": "Five Faces - Instrumental Version / Linear Movement",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -447,7 +444,7 @@
    "id": "7522444426889152529",
    "name": "Quest - Instrumental / Karthik",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -455,7 +452,7 @@
    "id": "7534945865749628929",
    "name": "The Masterful Music of a Musical Star Legend - Instrumental / Christopher Liam Rose",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -479,7 +476,7 @@
    "id": "6739959142577866753",
    "name": "Trap Mansion - Instrumental / Icfreeze",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 177
   },
@@ -513,7 +510,7 @@
    "id": "7515177165950322705",
    "name": "echo & ember - instrumental / M3 Phoenix",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -521,8 +518,7 @@
    "id": "7497492133575870465",
    "name": "FELT IT - Instrumental / BEATS BY EMB FLAME",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -538,7 +534,7 @@
    "id": "6842006602409609217",
    "name": "Not Meant to Strive - Instrumental Version / No Sons of Mine",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 60
   },
@@ -546,8 +542,7 @@
    "id": "6804338964435044354",
    "name": "Not This Time - Instrumental Version / Seroa",
    "genres": [
-    "ELECTRONIC",
-    "TROPICAL_HOUSE"
+    "ALL"
    ],
    "sec": 60
   },
@@ -604,7 +599,7 @@
    "id": "7539916621613516817",
    "name": "Forever be mine - Gunnaa forever be mine instrumental / Daxzeal",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -620,7 +615,8 @@
    "id": "7523419791127382017",
    "name": "Affirmation - Instrumental / Nick Varcity & Smitti Boi",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 60
   },
@@ -661,7 +657,8 @@
    "id": "7344797523372247042",
    "name": "Enough Is Enough - Instrumental / Jan Metternich archive",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 138
   },
@@ -693,7 +690,7 @@
    "id": "6733526660659808257",
    "name": "Can You Dance the Freeze Game? - Instrumental / The Zinghoppers!",
    "genres": [
-    "CHILDHOOD"
+    "ALL"
    ],
    "sec": 60
   },
@@ -717,7 +714,7 @@
    "id": "6817344245649639426",
    "name": "Passionate hardcore guitar instrumental songs / White  Hydrangea",
    "genres": [
-    "ROCK"
+    "ALL"
    ],
    "sec": 202
   },
@@ -725,7 +722,7 @@
    "id": "7534047910636406785",
    "name": "The Spiritual Rap Music Is Eternal Instrumental / Christopher Liam Rose",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 214
   },
@@ -741,7 +738,7 @@
    "id": "6906954772578846721",
    "name": "Piano with a sense of speed [instrumental band style](933574) / バターサンド",
    "genres": [
-    "JAZZ"
+    "ALL"
    ],
    "sec": 40
   },
