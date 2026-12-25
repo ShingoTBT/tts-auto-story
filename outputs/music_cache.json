@@ -48,7 +48,7 @@
    "id": "7195582831496529922",
    "name": "The Plug Randy - Instrumental / Dbagzonthebeat",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 219
   },
@@ -185,7 +185,7 @@
    "id": "6873241597962618882",
    "name": "Psalm 25 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 60
   },
@@ -495,7 +495,7 @@
    "id": "7468723885053134864",
    "name": "Make A Friend - Instrumental / Divinity Roxx & Divi Roxx Kids",
    "genres": [
-    "ALL"
+    "CHILDHOOD"
    ],
    "sec": 60
   },
@@ -503,8 +503,7 @@
    "id": "7539398723391195152",
    "name": "Moments Wit You - Instrumental / NROC",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -537,7 +536,7 @@
    "id": "6842006602409609217",
    "name": "Not Meant to Strive - Instrumental Version / No Sons of Mine",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -603,7 +602,7 @@
    "id": "7539916621613516817",
    "name": "Forever be mine - Gunnaa forever be mine instrumental / Daxzeal",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -611,7 +610,7 @@
    "id": "7005202970530809857",
    "name": "Mr. Cajon (inst.) / SWEET SALT",
    "genres": [
-    "ALTERNATIVE/INDIE"
+    "ALL"
    ],
    "sec": 47
   },
@@ -628,8 +627,7 @@
    "id": "7580930537503590417",
    "name": "settles - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -710,7 +708,7 @@
    "id": "7514036160529254416",
    "name": "Walay Rason - Piano Instrumental / Adonis Melencion",
    "genres": [
-    "ALL"
+    "EASY_LISTENING"
    ],
    "sec": 60
   },
@@ -742,7 +740,7 @@
    "id": "6906954772578846721",
    "name": "Piano with a sense of speed [instrumental band style](933574) / バターサンド",
    "genres": [
-    "ALL"
+    "JAZZ"
    ],
    "sec": 40
   },
@@ -750,7 +748,7 @@
    "id": "6969067771569113090",
    "name": "Senpai Notice Me: A Yandere Simulator Musical - Instrumental / Random Encounters",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -782,7 +780,7 @@
    "id": "7516451253591115792",
    "name": "Booty Banger - Instrumental / Dudja",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -790,7 +788,7 @@
    "id": "7493873392840722448",
    "name": "White Night - Instrumental / Thunder and Lightning",
    "genres": [
-    "ALL"
+    "METAL"
    ],
    "sec": 60
   },
@@ -798,7 +796,8 @@
    "id": "7342572332497750017",
    "name": "DIY - Instrumental / jJinxs",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
