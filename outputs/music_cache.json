@@ -40,7 +40,7 @@
    "id": "7584811630560249857",
    "name": "The Spiritual Star Instrumental / Christopher Liam Rose",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -128,7 +128,7 @@
    "id": "7510295174360090640",
    "name": "Drip Drop - Instrumental / CALL​ ME​ WINNER",
    "genres": [
-    "ALL"
+    "ALTERNATIVE/INDIE"
    ],
    "sec": 60
   },
@@ -225,7 +225,7 @@
    "id": "7229405238158788610",
    "name": "Everything Is Wonderful (Instrumental) / Go Mordecai",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 50
   },
@@ -233,7 +233,7 @@
    "id": "7503336026246907905",
    "name": "This Isn't Done - Instrumental / Frantic",
    "genres": [
-    "ALTERNATIVE/INDIE"
+    "ALL"
    ],
    "sec": 60
   },
@@ -503,7 +503,8 @@
    "id": "7539398723391195152",
    "name": "Moments Wit You - Instrumental / NROC",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "ALTERNATIVE_HIP_HOP"
    ],
    "sec": 60
   },
@@ -519,8 +520,7 @@
    "id": "7497492133575870465",
    "name": "FELT IT - Instrumental / BEATS BY EMB FLAME",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -627,7 +627,8 @@
    "id": "7580930537503590417",
    "name": "settles - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -740,7 +741,7 @@
    "id": "6906954772578846721",
    "name": "Piano with a sense of speed [instrumental band style](933574) / バターサンド",
    "genres": [
-    "JAZZ"
+    "ALL"
    ],
    "sec": 40
   },
@@ -756,7 +757,7 @@
    "id": "6798329363214370817",
    "name": "Flavor of the Day (Tribute Version) - Instrumental Version / Sam Shore",
    "genres": [
-    "COUNTRY"
+    "ALL"
    ],
    "sec": 60
   },
@@ -764,7 +765,7 @@
    "id": "6733570084431726594",
    "name": "Entre Nous - Instrumental / TromatizMusic",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
