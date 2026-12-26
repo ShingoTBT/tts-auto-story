@@ -20,6 +20,7 @@ max_chars: 300
 zernio_api_key_env: "ZERNIO_API_KEY_ACCOUNT3"
 zernio_account_id_env: "ZERNIO_THREADS_ACCOUNT_ID"
 comment_threshold: 20
+view_threshold: 10000  # 表示がこの回数以上なら、コメントが少なくても広告コメントを付ける(2026-12-26)
 comment_check_days: 4  # 当日〜3日前までをチェック対象にする
 
 monitor_platform: "threads"  # 監視用: tiktok または threads

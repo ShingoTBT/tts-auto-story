@@ -1,8 +1,12 @@
 #!/usr/bin/env python3
 """
-account3(Threads)の当日・前日分の投稿について、コメント数を確認し、
-しきい値(デフォルト20件)を超えていて未対応のものに、楽天商品リンク付きの
-コメントを自動投稿する。
+Threads(account3・4)の直近の投稿について、コメント数と表示回数を確認し、
+しきい値(コメント20件超え、または表示 view_threshold 回以上)に達していて未対応のものに、
+Amazonのリンク付きコメントを自動投稿する。
+
+- 商品検索(Creators API)が使えないときは、Amazonの検索結果ページへのリンクを使う(2026-12-26)。
+  APIの条件は「直近30日で10件の売上」で、11月末に外れて以来リンクが1件も付いていなかった
+- DRY_RUN=1 を付けると、投稿も記録もせずに内容だけ表示する
 
 使い方:
     python check_and_reply_comments.py accounts/account3_threads.yaml
@@ -13,6 +17,8 @@ import os
 import json
 import datetime
 import random
+import time
+import urllib.parse
 from pathlib import Path
 
 import yaml
@@ -21,8 +27,101 @@ import anthropic
 
 from generate import claude_extra_params, load_system_prompt
 from product_search import search_product
+from reply_comments_tiktok import request_retry, wait_429
 
 ZERNIO_API_BASE = "https://zernio.com/api/v1"
+DRY_RUN = os.environ.get("DRY_RUN") == "1"
+STATE_PATH = Path("outputs/comment_check_state.json")
+
+_last_call = [0.0]
+
+
+def zernio(method: str, path: str, api_key: str, headers: dict = None, **kw) -> requests.Response:
+    """Zernio を呼ぶ。1分60回の決まりに収まるよう間を1.1秒あけ、429 と接続切れは待ってやり直す。
+    (間をあけずに約190本を読んでいて、毎回半分ほどが 429 で数えられていなかった。2026-12-26)"""
+    for _ in range(6):
+        gap = time.time() - _last_call[0]
+        if gap < 1.1:
+            time.sleep(1.1 - gap)
+        _last_call[0] = time.time()
+        r = request_retry(method, f"{ZERNIO_API_BASE}/{path}",
+                          headers={"Authorization": f"Bearer {api_key}", **(headers or {})}, timeout=30, **kw)
+        if not wait_429(r):
+            break
+    r.raise_for_status()
+    return r
+
+
+def get_analytics(api_key: str, account_id: str, days: int) -> dict:
+    """直近の投稿の {post_id: (コメント数, 表示回数)} をまとめて取る(100本ずつ)"""
+    since = (datetime.datetime.now() - datetime.timedelta(days=days + 1)).strftime("%Y-%m-%d")
+    result = {}
+    for page in range(1, 5):
+        posts = zernio("GET", "analytics", api_key, params={
+            "platform": "threads", "accountId": account_id, "limit": 100, "page": page}).json().get("posts", [])
+        for p in posts:
+            a = p.get("analytics") or {}
+            for x in p.get("platforms", []):
+                if x.get("platformPostId"):
+                    result[str(x["platformPostId"])] = (a.get("comments") or 0, a.get("views") or 0)
+        if len(posts) < 100 or min((p.get("publishedAt") or "9") for p in posts) < since:
+            break
+    return result
+
+
+def build_amazon_search_link(keyword: str) -> str:
+    """Amazonの検索結果ページへのアソシエイトリンク(APIの資格がなくても作れる)"""
+    return "https://www.amazon.co.jp/s?" + urllib.parse.urlencode(
+        {"k": keyword, "tag": os.environ["AMAZON_ASSOCIATE_TAG"].strip()})
+
+
+def load_state() -> dict:
+    try:
+        return json.loads(STATE_PATH.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def save_state(state: dict) -> None:
+    if not DRY_RUN:
+        STATE_PATH.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def notify_once_a_day(key: str, text: str) -> None:
+    """同じお知らせが毎時届かないよう、1日1回だけ ChatWork に送る"""
+    print(f"お知らせ: {text}")
+    state = load_state()
+    today = datetime.date.today().isoformat()
+    sent = {k: v for k, v in state.get("notified", {}).items() if v == today}
+    if DRY_RUN or key in sent:
+        return
+    try:
+        send_chatwork_notification(text)
+        sent[key] = today
+        state["notified"] = sent
+        save_state(state)
+    except Exception as e:
+        print(f"ChatWork通知エラー: {e}")
+
+
+def note_amazon_api(ok: bool, detail: str = "") -> None:
+    """商品検索が使えるかどうかが変わったときだけ知らせる"""
+    state = load_state()
+    now = "ok" if ok else "ng"
+    before = state.get("amazon_api", "ng")  # 2026-11-29 ごろから使えない状態で始まる
+    if before == now:
+        return
+    text = ("Amazonの商品検索がまた使えるようになりました。広告コメントは商品のリンクに戻ります。" if ok else
+            f"Amazonの商品検索が使えなくなりました。広告コメントは検索結果ページのリンクで続けます。({detail[:150]})")
+    print(f"お知らせ: {text}")
+    if DRY_RUN:
+        return
+    try:
+        send_chatwork_notification(text)
+        state["amazon_api"] = now
+        save_state(state)
+    except Exception as e:
+        print(f"ChatWork通知エラー: {e}")
 
 
 def load_account_config(config_path: str) -> dict:
@@ -64,7 +163,6 @@ def get_comment_count(api_key: str, post_id: str, account_id: str, max_pages: in
     early_exit_threshold を指定すると、その件数を超えた時点で即座に打ち切る
     (「しきい値を超えているかどうか」だけが分かれば十分な場面で高速化するため)。
     """
-    headers = {"Authorization": f"Bearer {api_key}"}
     total = 0
     cursor = None
     pages = 0
@@ -74,13 +172,7 @@ def get_comment_count(api_key: str, post_id: str, account_id: str, max_pages: in
         if cursor:
             params["cursor"] = cursor
 
-        r = requests.get(
-            f"{ZERNIO_API_BASE}/inbox/comments/{post_id}",
-            headers=headers,
-            params=params,
-            timeout=20,
-        )
-        r.raise_for_status()
+        r = zernio("GET", f"inbox/comments/{post_id}", api_key, params=params)
         data = r.json()
         comments = data.get("comments", data.get("data", []))
         total += len(comments)
@@ -113,20 +205,15 @@ def has_own_comment(api_key: str, post_id: str, account_id: str, own_username: s
     if not own_username:
         return False
 
-    headers = {"Authorization": f"Bearer {api_key}"}
     own_username_clean = own_username.lstrip("@").lower()
 
-    r = requests.get(
-        f"{ZERNIO_API_BASE}/inbox/comments/{post_id}",
-        headers=headers,
-        params={"accountId": account_id},
-        timeout=20,
-    )
-    r.raise_for_status()
+    r = zernio("GET", f"inbox/comments/{post_id}", api_key, params={"accountId": account_id})
     data = r.json()
     comments = data.get("comments", data.get("data", []))
 
     for c in comments:
+        if (c.get("from") or {}).get("isOwner"):
+            return True
         author = str(
             c.get("username")
             or c.get("from", {}).get("username", "")
@@ -139,10 +226,6 @@ def has_own_comment(api_key: str, post_id: str, account_id: str, own_username: s
 
 
 def post_reply_comment(api_key: str, post_id: str, account_id: str, text: str, suppress_preview: bool = False) -> dict:
-    headers = {
-        "Authorization": f"Bearer {api_key}",
-        "Content-Type": "application/json",
-    }
     payload = {
         "accountId": account_id,
         "message": text,
@@ -153,13 +236,13 @@ def post_reply_comment(api_key: str, post_id: str, account_id: str, text: str, s
         payload["linkAttachment"] = None
         payload["disableLinkPreview"] = True
         payload["suppressPreview"] = True
-    r = requests.post(f"{ZERNIO_API_BASE}/inbox/comments/{post_id}", headers=headers, json=payload, timeout=20)
-    r.raise_for_status()
-    return r.json()
+    # 接続切れでやり直しても二重に投稿されないよう、投稿ごとに同じ鍵を付ける
+    return zernio("POST", f"inbox/comments/{post_id}", api_key,
+                  headers={"Idempotency-Key": f"ad-comment-{post_id}"}, json=payload).json()
 
 
 def extract_topic_keyword(post_text: str, model: str) -> str:
-    """投稿本文から、楽天で実際に検索してヒットしそうな商品カテゴリ名をClaudeに考えさせる(検索用)"""
+    """投稿本文から、Amazonで実際に検索してヒットしそうな商品カテゴリ名をClaudeに考えさせる(検索用)"""
     client = anthropic.Anthropic()
     response = client.messages.create(
         model=model,
@@ -167,7 +250,7 @@ def extract_topic_keyword(post_text: str, model: str) -> str:
         max_tokens=30,
         system=(
             "与えられた投稿の内容(人間関係の悩み・シチュエーション)を読み、"
-            "その話題に関連していて、かつ楽天市場で実際に検索すれば商品がヒットしそうな、"
+            "その話題に関連していて、かつAmazonで実際に検索すれば商品がヒットしそうな、"
             "具体的な商品カテゴリ名を1つ考えて出力してください。"
             "例：「引越しの手伝いへのお礼が一言だけだった」という話題なら「お礼ギフト」、"
             "「結婚式のご祝儀」の話題なら「ご祝儀袋」、"
@@ -186,7 +269,7 @@ def extract_topic_keyword(post_text: str, model: str) -> str:
     return keyword
 
 
-def generate_comment_phrase(post_text: str, product_name: str, model: str) -> str:
+def generate_comment_phrase(post_text: str, product_name: str, model: str, is_list: bool = False) -> str:
     """
     実際に見つかった商品名と投稿内容から、コメントの1行目(導入文)を丸ごと生成する。
     「↓↓」の後に「#AD」表記を挟んでから貼るリンクの、前置きとなる部分に入る、投稿内容と商品の両方に自然に合った短い一言。
@@ -237,12 +320,15 @@ def generate_comment_phrase(post_text: str, product_name: str, model: str) -> st
             "その他のルール：\n"
             "・1〜2行、合計25文字程度までの短さにすること\n"
             "・語尾は「〜かも」「〜かな」「〜？」「…」「😅」「😂」など、自然な口語・絵文字を使ってよい\n"
-            "・「ad」「PR」などの広告表記語は含めないこと(別途付与されるため)\n\n"
-            "出力は導入文のみ。説明・記号・Markdown記法・「型A：」のようなラベルは一切含めないこと。"
+            "・「ad」「PR」などの広告表記語は含めないこと(別途付与されるため)\n"
+            + ("・リンク先は1つの商品ではなく、その種類の商品がいろいろ並ぶ一覧ページ。"
+               "特定の商品を指す言い方（「この一冊」「この黒い〜」など）はせず、"
+               "「こういうの」「いろいろあるんだ」のように種類全体を指すこと\n" if is_list else "")
+            + "\n出力は導入文のみ。説明・記号・Markdown記法・「型A：」のようなラベルは一切含めないこと。"
         ),
         messages=[{
             "role": "user",
-            "content": f"投稿の内容:\n{post_text[:500]}\n\n実際に見つかった商品名:\n{product_name}",
+            "content": f"投稿の内容:\n{post_text[:500]}\n\n{'商品の種類' if is_list else '実際に見つかった商品名'}:\n{product_name}",
         }],
     )
     parts = [b.text for b in response.content if b.type == "text"]
@@ -365,6 +451,14 @@ def process_account(config_path: str):
     records = load_posted_threads(str(log_path))
 
     updated = False
+    view_threshold = config.get("view_threshold", 0)
+    failed = checked = 0
+
+    try:
+        stats = get_analytics(api_key, account_id, check_days)
+    except Exception as e:
+        print(f"一覧の取得エラー: {e} — 1本ずつ数えます")
+        stats = {}
 
     for record in records:
         if record.get("commented"):
@@ -375,17 +469,22 @@ def process_account(config_path: str):
             continue
 
         post_id = record["post_id"]
+        checked += 1
+        count, views = stats.get(str(post_id), (None, 0))
+        by_views = bool(view_threshold) and views >= view_threshold
 
-        try:
-            count = get_comment_count(api_key, post_id, account_id, early_exit_threshold=threshold)
-        except Exception as e:
-            print(f"コメント数取得エラー (post_id={post_id}): {e}")
+        # 一覧に無い投稿と、しきい値に近い投稿は、一覧の更新の遅れに備えて実際のコメントを数える
+        if not by_views and (count is None or threshold // 4 <= count <= threshold):
+            try:
+                count = max(count or 0, get_comment_count(api_key, post_id, account_id, early_exit_threshold=threshold))
+            except Exception as e:
+                print(f"コメント数取得エラー (post_id={post_id}): {e}")
+                failed += count is None
+                count = count or 0
+
+        if count <= threshold and not by_views:
             continue
-
-        print(f"post_id={post_id}: コメント数={count}")
-
-        if count <= threshold:
-            continue
+        print(f"post_id={post_id}: コメント数={count} 表示={views} → 対象")
 
         # 既に自分自身がこの投稿にコメント済みでないか確認する
         # (自動・手動を問わず、二重コメントを防ぐため)
@@ -393,9 +492,10 @@ def process_account(config_path: str):
         try:
             if own_username and has_own_comment(api_key, post_id, account_id, own_username):
                 print(f"post_id={post_id}: 既に自分のコメントが存在するためスキップします")
-                record["commented"] = True
-                updated = True
-                rewrite_posted_threads(str(log_path), records)
+                if not DRY_RUN:
+                    record["commented"] = True
+                    updated = True
+                    rewrite_posted_threads(str(log_path), records)
                 continue
         except Exception as e:
             print(f"既存コメント確認でエラー (post_id={post_id}): {e} — 念のためスキップします")
@@ -413,9 +513,22 @@ def process_account(config_path: str):
             print(f"商品検索キーワード: {keyword}")
 
             provider = os.environ.get("PRODUCT_SEARCH_PROVIDER", "amazon").lower().strip()
-            product = search_product(keyword, provider)
+            product, is_list = None, False
+            try:
+                product = search_product(keyword, provider)
+                if provider == "amazon":
+                    note_amazon_api(True)
+            except Exception as e:
+                if provider != "amazon":
+                    raise
+                detail = getattr(getattr(e, "response", None), "text", "") or str(e)
+                print(f"Amazonの商品検索が使えません: {detail[:200]}")
+                note_amazon_api(False, detail)
+            if not product and provider == "amazon":
+                # 商品検索が使えない・見つからないときは、検索結果ページのリンクにする
+                product, is_list = {"name": keyword, "url": build_amazon_search_link(keyword)}, True
             if product:
-                comment_phrase = generate_comment_phrase(post_text, product["name"], config.get("comment_model", config["model"]))
+                comment_phrase = generate_comment_phrase(post_text, product["name"], config.get("comment_model", config["model"]), is_list)
                 if provider == "rakuten":
                     # 楽天のみ、プレビュー抑制用の中継リダイレクトを経由する
                     # (Amazonは規約上、独自リダイレクトの使用が禁止されているため、素のリンクをそのまま使う)
@@ -436,9 +549,13 @@ def process_account(config_path: str):
             print(f"コメント文言: {comment_phrase}")
         except Exception as e:
             print(f"商品検索処理でエラー (post_id={post_id}): {e} — この投稿はスキップして次に進みます")
+            notify_once_a_day(f"link:{post_id}", f"広告コメントを付けられませんでした（{config['account_name']}）。次の回でもう一度試します。\n{str(e)[:200]}")
             continue
 
         comment_text = f"{comment_phrase}\n　↓↓\n#AD\n{link_url}"
+        if DRY_RUN:
+            print(f"【試し・投稿しません】\n{comment_text}")
+            continue
 
         try:
             post_reply_comment(api_key, post_id, account_id, comment_text)
@@ -454,7 +571,8 @@ def process_account(config_path: str):
             chatwork_label = config.get("chatwork_label", config["account_name"])
             notify_text = (
                 f"[info]コメント自動投稿：{chatwork_label}\n"
-                f"コメント数が{threshold}件を超えたため、商品リンク付きコメントを投稿しました。[hr]"
+                f"{'表示が' + format(views, ',') + '回になった' if count <= threshold else f'コメント数が{threshold}件を超えた'}ため、"
+                f"{'Amazonの検索結果ページの' if is_list else '商品'}リンク付きコメントを投稿しました。[hr]"
                 f"対象投稿:\n{post_text}\n\n"
                 f"投稿したコメント:\n{comment_text}[/info]"
             )
@@ -464,6 +582,11 @@ def process_account(config_path: str):
                 print(f"ChatWork通知エラー: {e}")
         except Exception as e:
             print(f"コメント投稿エラー (post_id={post_id}): {e}")
+            notify_once_a_day(f"post:{post_id}", f"広告コメントを投稿できませんでした（{config['account_name']}）。次の回でもう一度試します。\n{str(e)[:200]}")
+
+    print(f"確認した投稿={checked}本 一覧から={len(stats)}本 数えられなかった={failed}本")
+    if checked and failed / checked > 0.2:
+        notify_once_a_day(f"count:{config['account_name']}", f"広告コメントの確認で、{checked}本のうち{failed}本のコメント数を数えられませんでした（{config['account_name']}）。")
 
     if updated:
         print("このアカウントの処理が完了しました(すでに逐次保存済み)")
