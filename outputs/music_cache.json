@@ -13,7 +13,7 @@
    "id": "6761257956345382913",
    "name": "Le Croque-Mitaine - Instrumental / Magoyond",
    "genres": [
-    "ALL"
+    "METAL"
    ],
    "sec": 60
   },
@@ -63,7 +63,7 @@
    "id": "7007656851567282177",
    "name": "Western Division - Instrumental / The Society of Rockets",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -87,7 +87,7 @@
    "id": "7195582831496529922",
    "name": "The Plug Randy - Instrumental / Dbagzonthebeat",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 219
   },
@@ -137,7 +137,7 @@
    "id": "6732414224162621442",
    "name": "I Got It All - Instrumental / Netherfriends",
    "genres": [
-    "ELECTRONIC"
+    "ALL"
    ],
    "sec": 60
   },
@@ -153,7 +153,7 @@
    "id": "7503336026246907905",
    "name": "This Isn't Done - Instrumental / Frantic",
    "genres": [
-    "ALL"
+    "ALTERNATIVE/INDIE"
    ],
    "sec": 60
   },
@@ -201,8 +201,7 @@
    "id": "7140416773425203202",
    "name": "ZelDa - Instrumental / Eddy Giaguaro aka Sensi Skunk",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -210,7 +209,7 @@
    "id": "6977146375892895746",
    "name": "Medina - Instrumental / Ultra Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 226
   },
@@ -226,7 +225,7 @@
    "id": "7454650422579972097",
    "name": "The Best - Instrumental / Sam Ock",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -234,7 +233,7 @@
    "id": "7276948372857735169",
    "name": "Teka Teka - (instrumental) / Ace of Spades",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -259,7 +258,7 @@
    "id": "7041746504914061313",
    "name": "Psalm 91 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -350,7 +349,7 @@
    "id": "7317217251974629377",
    "name": "南風 (instrumental) / ioni",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -438,7 +437,7 @@
    "id": "7581535749633230864",
    "name": "Walking Down The Street - Instrumental / NROC",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -463,7 +462,7 @@
    "id": "7465271260962637825",
    "name": "over you - Instrumental / nottannercarlson",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 181
   },
@@ -544,7 +543,7 @@
    "id": "7455160581064345616",
    "name": "Diamond - Instrumental / Blizzard",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -560,7 +559,7 @@
    "id": "6842006602409609217",
    "name": "Not Meant to Strive - Instrumental Version / No Sons of Mine",
    "genres": [
-    "ALL"
+    "ROCK"
    ],
    "sec": 60
   },
@@ -568,7 +567,7 @@
    "id": "7493873392840722448",
    "name": "White Night - Instrumental / Thunder and Lightning",
    "genres": [
-    "METAL"
+    "ALL"
    ],
    "sec": 60
   },
@@ -576,7 +575,7 @@
    "id": "7454646744090494993",
    "name": "Rollercoaster - Instrumental / Sam Ock",
    "genres": [
-    "ALL"
+    "POP"
    ],
    "sec": 60
   },
@@ -592,8 +591,7 @@
    "id": "6804338964435044354",
    "name": "Not This Time - Instrumental Version / Seroa",
    "genres": [
-    "ELECTRONIC",
-    "TROPICAL_HOUSE"
+    "ALL"
    ],
    "sec": 60
   },
@@ -721,8 +719,7 @@
    "id": "7539398723391195152",
    "name": "Moments Wit You - Instrumental / NROC",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -771,8 +768,7 @@
    "id": "7523419791127382017",
    "name": "Affirmation - Instrumental / Nick Varcity & Smitti Boi",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -796,7 +792,8 @@
    "id": "7580930537503590417",
    "name": "settles - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP",
+    "TRAP_RAP"
    ],
    "sec": 60
   },
@@ -821,7 +818,7 @@
    "id": "7503644624842868737",
    "name": "once again - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 120
   }
