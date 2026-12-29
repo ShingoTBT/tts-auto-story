@@ -94,7 +94,7 @@
    "id": "7454629760867878928",
    "name": "Can I Have the Day With You - Instrumental / Sam Ock",
    "genres": [
-    "ALL"
+    "FOLK"
    ],
    "sec": 60
   },
@@ -143,7 +143,7 @@
    "id": "7506173586219255809",
    "name": "Kolazh me Instrumentale - Live / Lisi Elbasanit",
    "genres": [
-    "FOLK"
+    "ALL"
    ],
    "sec": 637
   },
@@ -167,8 +167,7 @@
    "id": "7519402717346252801",
    "name": "The Exorcist (Instrumental) / Dudja",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -257,7 +256,7 @@
    "id": "7276948372857735169",
    "name": "Teka Teka - (instrumental) / Ace of Spades",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -273,7 +272,7 @@
    "id": "6977146375892895746",
    "name": "Medina - Instrumental / Ultra Beats",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 226
   },
@@ -298,7 +297,7 @@
    "id": "6873241597962618882",
    "name": "Psalm 25 - Instrumental / Poor Bishop Hooper",
    "genres": [
-    "EASY_LISTENING"
+    "ALL"
    ],
    "sec": 60
   },
@@ -387,8 +386,7 @@
    "id": "7511844528723068945",
    "name": "good counsel - Instrumental / Daily Twitch Stream Beats",
    "genres": [
-    "HIP_HOP/RAP",
-    "ALTERNATIVE_HIP_HOP"
+    "ALL"
    ],
    "sec": 172
   },
@@ -412,8 +410,7 @@
    "id": "7344797523372247042",
    "name": "Enough Is Enough - Instrumental / Jan Metternich archive",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 138
   },
@@ -429,7 +426,7 @@
    "id": "7593970470983469057",
    "name": "OKIKE - INSTRUMENTAL / MiLes Ethereal",
    "genres": [
-    "ALL"
+    "HIP_HOP/RAP"
    ],
    "sec": 60
   },
@@ -564,7 +561,7 @@
    "id": "7581535749633230864",
    "name": "Walking Down The Street - Instrumental / NROC",
    "genres": [
-    "HIP_HOP/RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -572,7 +569,7 @@
    "id": "7229405238158788610",
    "name": "Everything Is Wonderful (Instrumental) / Go Mordecai",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 50
   },
@@ -710,8 +707,7 @@
    "id": "7241451465079638017",
    "name": "Roog2 - Instrumental / jJinxs",
    "genres": [
-    "HIP_HOP/RAP",
-    "TRAP_RAP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -728,8 +724,7 @@
    "id": "6813092906597877762",
    "name": "I Need More of You - Instrumental Version / Hallman",
    "genres": [
-    "ELECTRONIC",
-    "TROPICAL_HOUSE"
+    "ALL"
    ],
    "sec": 60
   },
@@ -745,7 +740,7 @@
    "id": "7454646744090494993",
    "name": "Rollercoaster - Instrumental / Sam Ock",
    "genres": [
-    "POP"
+    "ALL"
    ],
    "sec": 60
   },
@@ -777,7 +772,7 @@
    "id": "7164813679257454594",
    "name": "Linda (Instrumental) / Ultra Beats",
    "genres": [
-    "ALL"
+    "ELECTRONIC"
    ],
    "sec": 60
   },
@@ -810,7 +805,7 @@
    "id": "7394859195697530896",
    "name": "Dystopian Dream (Instrumental) / Benedy",
    "genres": [
-    "METAL"
+    "ALL"
    ],
    "sec": 35
   },
