@@ -446,12 +446,11 @@ def build_muse_request(url: str, username: str, comment_text: str) -> str:
 
 
 def queue_for_muse(record: dict, config: dict, reason: str, post_text: str, comment_text: str) -> None:
-    """コメント待ちとして記録し、Muse への頼み文を ChatWork に送る。送れなかったら記録せず、次の回でやり直す"""
-    request = build_muse_request(get_post_url(record), _extract_own_username(config), comment_text)
+    """コメント待ちとして記録し、ChatWork に知らせる(Muse が毎日9・13・19・22時に一覧を見て付ける)。送れなかったら記録せず、次の回でやり直す"""
     send_chatwork_notification(
-        f"{USER_CHATWORK_TO}\n[info][title]コメント待ちがあります：{config.get('chatwork_label', config['account_name'])}[/title]"
-        f"{reason}ため、広告コメントの文面を用意しました。自動では付けません。\n"
-        f"下の文を Muse に貼って頼んでください。[code]{request}[/code][hr]対象投稿:\n{post_text}[/info]")
+        f"[info][title]コメント待ちに入れました：{config.get('chatwork_label', config['account_name'])}[/title]"
+        f"{reason}ため、広告コメントの文面を用意しました。\n"
+        f"次の 9時・13時・19時・22時 のどれかで Muse が付けます。何もしなくて大丈夫です。\n{get_post_url(record)}[hr]{comment_text}[hr]対象投稿:\n{post_text}[/info]")
     record["ad_queue"] = {"queued_at": datetime.datetime.now().isoformat(), "comment": comment_text}
 
 
@@ -469,10 +468,11 @@ def check_queued(record: dict, config: dict, api_key: str, account_id: str) -> b
     age = datetime.datetime.now() - datetime.datetime.fromisoformat(queue["queued_at"])
     if queue.get("reminded") or age < datetime.timedelta(hours=REMIND_HOURS):
         return False
+    request = build_muse_request(get_post_url(record), _extract_own_username(config), queue["comment"])
     try:
         send_chatwork_notification(
             f"{USER_CHATWORK_TO}\n[info]広告コメントがまだ付いていません：{config.get('chatwork_label', config['account_name'])}\n"
-            f"{get_post_url(record)}\n（この投稿へのお知らせはこれで最後です）[/info]")
+            f"Muse の自動の作業が止まっているかもしれません。下の文を Muse に貼ると、この投稿だけ頼めます。[code]{request}[/code]\n（この投稿へのお知らせはこれで最後です）[/info]")
         queue["reminded"] = True
         return True
     except Exception as e:
