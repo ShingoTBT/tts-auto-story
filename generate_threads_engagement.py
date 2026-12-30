@@ -9,6 +9,7 @@ threads_engagement_v1.mdプロンプトで、共感/議論を呼ぶ創作エピ�
 
 import sys
 import os
+import json
 import re
 import random
 import datetime
@@ -47,14 +48,66 @@ def load_account_config(config_path: str) -> dict:
         return yaml.safe_load(f)
 
 
-def build_user_message(recent_titles: list[str], topic_categories: list[str] = None) -> str:
-    if topic_categories:
-        # コード側で明示的にテーマをランダム選択する
-        # (AI任せのランダム選択だと1つのテーマに偏る傾向があるため)
-        topic = random.choice(topic_categories)
+def load_log_records(titles_log_path: str) -> list[dict]:
+    """重複防止の記録を新しい順ではなく記録順で返す(壊れた行は飛ばす)"""
+    records = []
+    path = Path(titles_log_path)
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            try:
+                rec = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(rec, dict):
+                records.append(rec)
+    return records
+
+
+def pick_topic(topics: list[str], records: list[dict]) -> str:
+    """最近使っていない場面を選ぶ。直近で使った場面(全体の8割まで)は候補から外す"""
+    used = [r["topic"] for r in records if r.get("topic") in topics]
+    recent = []
+    for t in reversed(used):
+        if t not in recent:
+            recent.append(t)
+        if len(recent) >= int(len(topics) * 0.8):
+            break
+    # 同じ大分類(「ママ友：」など)が続かないよう、直前2回と同じ分類も外す
+    groups = {t.split("：")[0] for t in used[-2:]}
+    fresh = [t for t in topics if t not in recent]
+    return random.choice([t for t in fresh if t.split("：")[0] not in groups] or fresh or topics)
+
+
+def load_recent_posts(output_dir: str, count: int) -> list[str]:
+    """直近に投稿した本文(似すぎチェック用)"""
+    path = Path(output_dir) / "posted_threads.jsonl"
+    posts = []
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines()[-count:]:
+            try:
+                posts.append(json.loads(line)["raw_result"]["post"]["content"])
+            except (json.JSONDecodeError, KeyError, TypeError):
+                continue
+    return [p for p in posts if p]
+
+
+def similarity(a: str, b: str) -> float:
+    """2文字ずつの重なりで見た似ている度合い(0〜1)。別々の話はおよそ0.25以下"""
+    def grams(t):
+        t = re.sub(r"[^\w]", "", t)
+        return {t[i:i + 2] for i in range(len(t) - 1)}
+    x, y = grams(a), grams(b)
+    return len(x & y) / len(x | y) if x and y else 0.0
+
+
+def build_user_message(recent_titles: list[str], topic: str = None) -> str:
+    if topic:
+        # テーマはコード側で決める(AI任せだと1つの話に偏るため)
         base = (
             "指定要件を厳守して、共感/議論を呼ぶ投稿を1本、創作してください。\n\n"
-            f"今回は【{topic}】というテーマで書いてください。"
+            f"今回は【{topic}】という場面で書いてください。"
+            "指示文の中の例文(給食費・結婚式の欠席・送迎など)の話をそのまま使わず、"
+            "この場面で起きる新しい出来事を考えてください。"
         )
     else:
         base = "指定要件を厳守して、共感/議論を呼ぶ投稿を1本、創作してください。"
@@ -102,6 +155,14 @@ def clean_dedup_title(t: str) -> str:
 def summarize_for_dedup(text: str, model: str) -> str:
     """投稿本文から、重複チェック用の短い要約(シチュエーションの型)をClaudeに作らせる"""
     client = anthropic.Anthropic()
+    for _ in range(3):  # 長すぎる・複数行の返事が2割ほどあるので、取れるまで3回まで頼む
+        title = _summarize_once(client, text, model)
+        if title:
+            return title
+    return "（要約できず）"
+
+
+def _summarize_once(client, text: str, model: str) -> str:
     response = client.messages.create(
         model=model,
         **claude_extra_params(model),
@@ -113,7 +174,7 @@ def summarize_for_dedup(text: str, model: str) -> str:
         messages=[{"role": "user", "content": text}],
     )
     parts = [b.text for b in response.content if b.type == "text"]
-    return clean_dedup_title("".join(parts)) or "（要約できず）"
+    return clean_dedup_title("".join(parts))
 
 
 def main():
@@ -158,7 +219,13 @@ def _run():
         ) if c and c != "（要約できず）"
     ][-_count:]
     topic_categories = config.get("topic_categories")
-    user_message = build_user_message(recent_titles, topic_categories)
+    topic = None
+    if topic_categories:
+        topic = pick_topic(topic_categories, load_log_records(config["titles_log_file"]))
+        print(f"今回の場面: {topic}")
+    user_message = build_user_message(recent_titles, topic)
+    recent_posts = load_recent_posts(config["output_dir"], config.get("similar_check_count", 72))
+    similar_limit = config.get("similar_limit", 0.33)
 
     min_chars = config.get("min_chars", 200)
     max_chars = config.get("max_chars", 300)
@@ -177,6 +244,11 @@ def _run():
             leak = check_ai_leak(output_text)
             if leak:
                 is_valid, msg = False, f"AI が作っているとわかる文があるので作り直します: 「{leak}」"
+        # 似すぎは作り直すが、最後の2回は見逃す(投稿が止まるほうが困るため)
+        if is_valid and attempt <= max_retries - 2:
+            score = max((similarity(output_text, p) for p in recent_posts), default=0.0)
+            if score >= similar_limit:
+                is_valid, msg = False, f"最近の投稿と似すぎています({score:.2f})"
         if is_valid:
             break
         print(f"[試行{attempt}] {msg}")
@@ -198,7 +270,7 @@ def _run():
         f.write(output_text)
 
     summary = summarize_for_dedup(output_text, config["model"])
-    append_title_log(config["titles_log_file"], summary)
+    append_title_log(config["titles_log_file"], summary, topic)
 
     print(f"生成完了: {output_path}")
     print(f"文字数: {len(output_text)}")

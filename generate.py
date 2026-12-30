@@ -201,7 +201,7 @@ def load_recent_titles(titles_log_path: str, count: int) -> list[str]:
     return titles[-count:]
 
 
-def append_title_log(titles_log_path: str, title: str) -> None:
+def append_title_log(titles_log_path: str, title: str, topic: str = None) -> None:
     path = Path(titles_log_path)
     path.parent.mkdir(parents=True, exist_ok=True)
 
@@ -209,6 +209,8 @@ def append_title_log(titles_log_path: str, title: str) -> None:
         "title": title,
         "generated_at": datetime.datetime.now().isoformat(),
     }
+    if topic:
+        record["topic"] = topic
 
     with open(path, "a", encoding="utf-8") as f:
         f.write(json.dumps(record, ensure_ascii=False) + "\n")
