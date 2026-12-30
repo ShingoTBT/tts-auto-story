@@ -26,3 +26,19 @@ jobs:
             cat "$(ls -t outputs/account4_threads/2*.txt | head -1)"
             echo; sleep 2
           done
+      # 「同じ話か」の確かめが効くかを、分かっている組み合わせで見る + 子育ての見本を1本作る
+      - name: Check same-story detection
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python - <<'EOF'
+          import generate_threads_engagement as g
+          t = open("outputs/account3_parenting/20261230_085028.txt", encoding="utf-8").read()
+          m = "claude-haiku-5-5"
+          other = ["祖父母と育児方針のズレで板挟みになる状況", "連絡帳と口頭の話がズレて迷う", "時短で早退するたび同僚に嫌味を言われる", "園の役員を引き受けて負担が増えた"]
+          for n in range(3):
+              print("同じ話あり →", g.find_same_story(t, other + ["時短なのに業務量は据え置き、持ち帰りが増える状況"], m) or "なし", "／同じ話なし →", g.find_same_story(t, other, m) or "なし")
+          EOF
+          python generate_threads_engagement.py accounts/account3_threads.yaml
+          echo "===== 見本 子育て ====="
+          cat "$(ls outputs/account3_parenting/2*.txt | sort | tail -1)"

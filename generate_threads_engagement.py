@@ -78,6 +78,28 @@ def pick_topic(topics: list[str], records: list[dict]) -> str:
     return random.choice([t for t in fresh if t.split("：")[0] not in groups] or fresh or topics)
 
 
+def find_same_story(text: str, titles: list[str], model: str) -> str:
+    """最近の投稿の要約の中に、実質同じ話があればその要約を返す(無い・確認に失敗したときは空)"""
+    if not titles:
+        return ""
+    listing = "\n".join(f"{i}: {t}" for i, t in enumerate(titles))
+    try:
+        r = anthropic.Anthropic().messages.create(
+            model=model, **claude_extra_params(model), max_tokens=20,
+            system=(
+                "新しい投稿と、最近の投稿の要約一覧を比べます。読者が「また同じ話だ」と感じるもの"
+                "(登場する立場・出来事・悩みの中心が同じ)があれば、その番号だけを答えてください。"
+                "大きなテーマが同じでも、起きた出来事が違えば別の話です。無ければ -1 だけを答えてください。"
+            ),
+            messages=[{"role": "user", "content": f"【新しい投稿】\n{text}\n\n【最近の投稿の要約】\n{listing}"}])
+        m = re.search(r"-?\d+", "".join(b.text for b in r.content if b.type == "text"))
+        i = int(m.group()) if m else -1
+        return titles[i] if 0 <= i < len(titles) else ""
+    except Exception as e:
+        print(f"同じ話かの確認に失敗(そのまま進めます): {e}")
+        return ""
+
+
 X_TOPIC_PREFIX = "X："
 
 
@@ -286,6 +308,12 @@ def _run():
             score = max((similarity(output_text, p) for p in recent_posts), default=0.0)
             if score >= similar_limit:
                 is_valid, msg = False, f"最近の投稿と似すぎています({score:.2f})"
+            else:
+                same = find_same_story(output_text, recent_titles, config["model"])
+                if same:
+                    is_valid, msg = False, f"最近の投稿と同じ話です: 「{same}」"
+                    # 同じ頼み方だと同じ話に戻りやすいので、避ける話をはっきり伝えて書き直させる
+                    user_message += f"\n\n【書き直し】「{same}」と同じ話になりました。これとは違う出来事・違う相手・違う悩みで書いてください。"
         if is_valid:
             break
         print(f"[試行{attempt}] {msg}")
