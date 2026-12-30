@@ -295,7 +295,8 @@ def _run():
     min_chars = config.get("min_chars", 200)
     max_chars = config.get("max_chars", 300)
 
-    max_retries = 5
+    max_retries = 7
+    similar_tries = 3  # 似すぎ・同じ話の確認で作り直すのは最初の3回まで
     output_text = ""
     fallback = ""  # 似ている以外は問題なかった文。全部だめだったときに使い、投稿を止めない
     length_note = ""
@@ -312,15 +313,17 @@ def _run():
             # 何も伝えずに作り直すと何度も長くなるので、今の文を見せて長さだけ直させる
             length_note = (
                 f"\n\n【長さの直し】次の文は{len(output_text)}文字でした。話の中身は変えずに、"
-                f"出来事を1つに絞って、必ず{min_chars}〜{max_chars - 30}文字に書き直してください。"
+                f"{'文を2つか3つ削って短くし' if len(output_text) > max_chars else '少しだけ詳しくし'}、"
+                # AI は頼んだ長さより2割ほど長く書くので、上限よりかなり短く頼む
+                f"{min_chars}〜{max(min_chars + 20, max_chars - 70)}文字に書き直してください。"
                 f"書き直した本文だけを出してください。\n---\n{output_text}\n---"
             )
         if is_valid:
             leak = check_ai_leak(output_text)
             if leak:
                 is_valid, msg = False, f"AI が作っているとわかる文があるので作り直します: 「{leak}」"
-        # 似すぎは作り直すが、最後の2回は見逃す(投稿が止まるほうが困るため)
-        if is_valid and attempt <= max_retries - 2:
+        # 似すぎは作り直すが、4回目からは見逃す(投稿が止まるほうが困るため)
+        if is_valid and attempt <= similar_tries:
             candidate = output_text
             score = max((similarity(output_text, p) for p in recent_posts), default=0.0)
             if score >= similar_limit:

@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       parenting_only:
-        description: "true なら子育ての見本5本だけ(X の料金はかからない)"
+        description: "true なら子育ての見本8本だけ(X の料金はかからない)"
         default: "false"
 
 jobs:
@@ -53,7 +53,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          for i in 1 2 3 4 5; do
+          for i in 1 2 3 4 5 6 7 8; do
             python generate_threads_engagement.py accounts/account3_threads.yaml || echo "見本 $i は失敗"
             echo "===== 見本 子育て $i ====="
             cat "$(ls outputs/account3_parenting/2*.txt | sort | tail -1)"
