@@ -212,7 +212,8 @@ def summarize_for_dedup(text: str, model: str) -> str:
         title = _summarize_once(client, text, model)
         if title:
             return title
-    return "（要約できず）"
+    # 記録が抜けると次から「同じ話か」を確かめられないので、書き出しで代える
+    return clean_dedup_title(text.strip().split("\n")[0][:38]) or "（要約できず）"
 
 
 def _summarize_once(client, text: str, model: str) -> str:
@@ -224,7 +225,12 @@ def _summarize_once(client, text: str, model: str) -> str:
             "与えられた投稿のシチュエーションを、10〜20文字程度の一言で要約してください。"
             "要約の一言だけを1行で出力し、投稿への返事・共感・解説・見出し・記号は書かないでください。"
         ),
-        messages=[{"role": "user", "content": text}],
+        # 本文だけを渡すと、話しかけられたと受け取って返事を書くことがあるため、囲んで頼む
+        messages=[{"role": "user", "content": (
+            f"<投稿>\n{text}\n</投稿>\n\n"
+            "この投稿の出来事を、30文字以内の一言で要約してください（例：発表会の配役を先生に聞いて気まずくなった）。"
+            "投稿者への返事は書かず、要約の1行だけを出してください。"
+        )}],
     )
     parts = [b.text for b in response.content if b.type == "text"]
     return clean_dedup_title("".join(parts))
