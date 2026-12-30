@@ -6,6 +6,8 @@ Amazonのリンク付きコメントを自動投稿する。
 
 - 商品検索(Creators API)が使えないときは、Amazonの検索結果ページへのリンクを使う(2026-12-26)。
   APIの条件は「直近30日で10件の売上」で、11月末に外れて以来リンクが1件も付いていなかった
+- 設定 ad_comment_mode: "muse" のアカウントは、自動でコメントせず、文面を用意して ChatWork に知らせる(2026-12-30)。
+  待ちの一覧は outputs/ad_comment_queue.md。自分のコメントが付いたのを確認したら一覧から外す
 - DRY_RUN=1 を付けると、投稿も記録もせずに内容だけ表示する
 
 使い方:
@@ -321,6 +323,7 @@ def generate_comment_phrase(post_text: str, product_name: str, model: str, is_li
             "・1〜2行、合計25文字程度までの短さにすること\n"
             "・語尾は「〜かも」「〜かな」「〜？」「…」「😅」「😂」など、自然な口語・絵文字を使ってよい\n"
             "・「ad」「PR」などの広告表記語は含めないこと(別途付与されるため)\n"
+            "・「買った」「使ってみたら良かった」など、実際に買った・使ったという体験は書かないこと\n"
             + ("・リンク先は1つの商品ではなく、その種類の商品がいろいろ並ぶ一覧ページ。"
                "特定の商品を指す言い方（「この一冊」「この黒い〜」など）はせず、"
                "「こういうの」「いろいろあるんだ」のように種類全体を指すこと\n" if is_list else "")
@@ -419,6 +422,77 @@ def send_chatwork_notification(text: str) -> None:
     r.raise_for_status()
 
 
+QUEUE_PATH = Path("outputs/ad_comment_queue.md")
+USER_CHATWORK_TO = "[To:237628]"
+REMIND_HOURS = 24
+
+
+def get_post_url(record: dict) -> str:
+    """投稿の URL。記録に無ければ空"""
+    post = (record.get("raw_result") or {}).get("post") or {}
+    for p in post.get("platforms") or []:
+        if p.get("platformPostUrl"):
+            return p["platformPostUrl"]
+    return ""
+
+
+def build_muse_request(url: str, username: str, comment_text: str) -> str:
+    return (
+        f"次の Threads の投稿に、@{username} のアカウントから、下の【コメント】をそのまま1回だけコメントしてください。\n"
+        "リンクのプレビュー（画像のカード）は消してから送ってください。\n"
+        f"すでに @{username} のコメントが付いているときは、何もしないで教えてください。\n\n"
+        f"【投稿】\n{url}\n\n【コメント】\n{comment_text}"
+    )
+
+
+def queue_for_muse(record: dict, config: dict, reason: str, post_text: str, comment_text: str) -> None:
+    """コメント待ちとして記録し、Muse への頼み文を ChatWork に送る。送れなかったら記録せず、次の回でやり直す"""
+    request = build_muse_request(get_post_url(record), _extract_own_username(config), comment_text)
+    send_chatwork_notification(
+        f"{USER_CHATWORK_TO}\n[info][title]コメント待ちがあります：{config.get('chatwork_label', config['account_name'])}[/title]"
+        f"{reason}ため、広告コメントの文面を用意しました。自動では付けません。\n"
+        f"下の文を Muse に貼って頼んでください。[code]{request}[/code][hr]対象投稿:\n{post_text}[/info]")
+    record["ad_queue"] = {"queued_at": datetime.datetime.now().isoformat(), "comment": comment_text}
+
+
+def check_queued(record: dict, config: dict, api_key: str, account_id: str) -> bool:
+    """コメント待ちの投稿に自分のコメントが付いたか確かめる。記録を変えたら True"""
+    queue = record["ad_queue"]
+    try:
+        if has_own_comment(api_key, record["post_id"], account_id, _extract_own_username(config)):
+            print(f"post_id={record['post_id']}: コメントが付いたのを確認しました")
+            record["commented"] = True
+            return True
+    except Exception as e:
+        print(f"コメント待ちの確認エラー (post_id={record['post_id']}): {e}")
+        return False
+    age = datetime.datetime.now() - datetime.datetime.fromisoformat(queue["queued_at"])
+    if queue.get("reminded") or age < datetime.timedelta(hours=REMIND_HOURS):
+        return False
+    try:
+        send_chatwork_notification(
+            f"{USER_CHATWORK_TO}\n[info]広告コメントがまだ付いていません：{config.get('chatwork_label', config['account_name'])}\n"
+            f"{get_post_url(record)}\n（この投稿へのお知らせはこれで最後です）[/info]")
+        queue["reminded"] = True
+        return True
+    except Exception as e:
+        print(f"ChatWork通知エラー: {e}")
+        return False
+
+
+def write_queue_file(config_paths: list[str]) -> None:
+    """コメント待ちの一覧を書き出す"""
+    items = []
+    for path in config_paths:
+        config = load_account_config(path)
+        for r in load_posted_threads(str(Path(config["output_dir"]) / "posted_threads.jsonl")):
+            if r.get("ad_queue") and not r.get("commented") and is_within_check_window(r["posted_at"], config.get("comment_check_days", 2)):
+                items.append(f"## @{_extract_own_username(config)}\n\n- 投稿: {get_post_url(r)}\n\n```\n{r['ad_queue']['comment']}\n```\n")
+    text = "# 広告コメント待ちの一覧\n\n" + ("\n".join(items) if items else "いまはありません。\n")
+    if not DRY_RUN:
+        QUEUE_PATH.write_text(text, encoding="utf-8")
+
+
 def main():
     if len(sys.argv) < 2:
         print("使い方: python check_and_reply_comments.py <account_config1.yaml> [account_config2.yaml ...]")
@@ -430,6 +504,10 @@ def main():
             process_account(config_path)
         except Exception as e:
             print(f"[エラー] {config_path} の処理全体が失敗しました: {e} — 次のアカウントに進みます")
+    try:
+        write_queue_file(sys.argv[1:])
+    except Exception as e:
+        print(f"コメント待ちの一覧を書けませんでした: {e}")
 
 
 def _extract_own_username(config: dict) -> str:
@@ -469,6 +547,10 @@ def process_account(config_path: str):
             continue
 
         post_id = record["post_id"]
+        if record.get("ad_queue"):
+            if not DRY_RUN and check_queued(record, config, api_key, account_id):
+                rewrite_posted_threads(str(log_path), records)
+            continue
         checked += 1
         count, views = stats.get(str(post_id), (None, 0))
         by_views = bool(view_threshold) and views >= view_threshold
@@ -555,6 +637,16 @@ def process_account(config_path: str):
         comment_text = f"{comment_phrase}\n　↓↓\n#AD\n{link_url}"
         if DRY_RUN:
             print(f"【試し・投稿しません】\n{comment_text}")
+            continue
+
+        if config.get("ad_comment_mode") == "muse" and get_post_url(record):
+            reason = f"表示が{views:,}回になった" if count <= threshold else f"コメント数が{threshold}件を超えた"
+            try:
+                queue_for_muse(record, config, reason, post_text, comment_text)
+                rewrite_posted_threads(str(log_path), records)
+                print(f"コメント待ちに入れました (post_id={post_id})")
+            except Exception as e:
+                print(f"コメント待ちのお知らせエラー (post_id={post_id}): {e} — 次の回でもう一度試します")
             continue
 
         try:

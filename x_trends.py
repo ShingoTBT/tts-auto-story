@@ -57,12 +57,12 @@ def fetch_trends() -> list[dict]:
     return out
 
 
-def search_posts(name: str) -> list[str]:
+def search_posts(name: str, limit: int = POSTS_TO_READ) -> list[str]:
     """そのトレンドの日本語の投稿(リポスト・返信は除く)。本文だけ、アカウント名と URL は消す"""
     q = f'"{name}"' if " " in name and not name.startswith("#") else name
     query = f"{q} lang:ja -is:retweet -is:reply"
     r = requests.get(f"{X_API}/tweets/search/recent", headers=_headers(), timeout=30, params={
-        "query": query, "max_results": POSTS_TO_READ, "sort_order": "relevancy",
+        "query": query, "max_results": limit, "sort_order": "relevancy",
         "tweet.fields": "public_metrics",
     })
     r.raise_for_status()
@@ -152,6 +152,49 @@ def try_x_candidate(news_items, recent_posts, recent_keywords, topic, force_x=Fa
         return None
     print(f"  → X のトレンド「{name}」を使います")
     return build_candidate(name)
+
+
+THREADS_POSTS_TO_READ = 10   # Threads 用は1回 約 $0.06(トレンド 0.01 + 投稿10件 0.05)
+
+THREADS_X_NOTE = (
+    "下の「SNSで今話題のこと」を題材に借りて、オマージュした投稿を1本作ってください。\n"
+    "- 何が話題で、どこで意見が分かれているかをつかみ、自分の言葉で新しく書く。材料の文や言い回しを写さない\n"
+    "- 日常の「あるある」や「これってアリ？ナシ？」に置き換えるか、話題への素朴な感想・疑問として書く\n"
+    "- 実在の人物・団体・商品について、材料に無い事実を作らない。悪口を書かない。確かめられないことは「〜って話題になってるけど」のようにぼかす\n"
+    "- 自分が現地に行った・買った・本人に会ったなど、実在の出来事に関わる体験を作らない\n"
+    "- 一般の人の名前・アカウント名・個人が分かることを書かない。「X」「Twitter」「ツイート」と書かず「SNS」と書く\n"
+    "- 初めて読む人にも何の話か分かるように書く。文字数・改行などの決まりは指示文のとおり\n")
+
+
+def pick_for_threads(recent_names: list[str], recent_titles: list[str]) -> dict | None:
+    """Threads(クセツヨ)用: 意見が集まりそうなトレンドを1つ選び、{name, posts} を返す。合うものが無ければ None"""
+    import anthropic
+    from generate import claude_extra_params
+
+    trends = [t for t in fetch_trends() if t["name"] not in recent_names][:40]
+    if not trends:
+        return None
+    trend_list = "\n".join(f"{n}: {t['name']}" + (f"(投稿数 {t['count']})" if t["count"] else "") for n, t in enumerate(trends))
+    prompt = (
+        "Threads の「人間関係・マナー・お金・価値観の違いで意見が分かれる話」のアカウントで、SNSのトレンドを題材に1本投稿します。\n"
+        "読んだ人が自分の意見や体験をコメントしたくなるトレンドを1つ選んでください。\n"
+        "- 良い: 賛否が分かれる、誰でも自分の話として語れる（食べ物・買い物・仕事・家族・季節の行事・流行り言葉・話題の番組や作品など）\n"
+        "- 選ばない: 政治・選挙・宗教・事件・事故・訃報・病気・災害・炎上や不祥事や謝罪・一般の個人が中心の話・"
+        "意味が分からない単語・ゲームなどの内輪の話・お祝いのハッシュタグ・成人向け\n"
+        "- 最近の投稿と同じ話は選ばない\n"
+        "合うものが無ければ無理に選ばない。\n"
+        "回答は JSON 1つだけ: {\"index\": 番号}、無ければ {\"index\": -1}。説明は書かない。\n\n"
+        f"【トレンド】\n{trend_list}\n\n【最近の投稿】\n" + ("\n".join(f"- {t}" for t in recent_titles) or "(なし)")
+    )
+    r = anthropic.Anthropic().messages.create(model=PICK_MODEL, max_tokens=100, **claude_extra_params(PICK_MODEL),
+                                              messages=[{"role": "user", "content": prompt}])
+    text = "".join(b.text for b in r.content if getattr(b, "type", "") == "text")
+    idx = int(json.loads(text[text.index("{"):text.rindex("}") + 1])["index"])
+    if not 0 <= idx < len(trends):
+        return None
+    name = trends[idx]["name"]
+    posts = search_posts(name, THREADS_POSTS_TO_READ)
+    return {"name": name, "posts": posts} if len(posts) >= 4 else None
 
 
 if __name__ == "__main__":
