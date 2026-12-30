@@ -291,20 +291,31 @@ def _run():
 
     max_retries = 5
     output_text = ""
+    fallback = ""  # 似ている以外は問題なかった文。全部だめだったときに使い、投稿を止めない
+    length_note = ""
     for attempt in range(1, max_retries + 1):
-        output_text = call_claude(system_prompt, user_message, config["model"])
+        output_text = call_claude(system_prompt, user_message + length_note, config["model"])
+        length_note = ""
         output_text = strip_meta_commentary(output_text)
         output_text = strip_wrapping_quotes(output_text)
         output_text = enforce_period_linebreaks(output_text)
         output_text = strip_period_after_emoji(output_text)
         output_text = fix_english_numbers(output_text)
         is_valid, msg = validate_length(output_text, min_chars, max_chars)
+        if not is_valid:
+            # 何も伝えずに作り直すと何度も長くなるので、今の文を見せて長さだけ直させる
+            length_note = (
+                f"\n\n【長さの直し】次の文は{len(output_text)}文字でした。話の中身は変えずに、"
+                f"出来事を1つに絞って、必ず{min_chars}〜{max_chars - 30}文字に書き直してください。"
+                f"書き直した本文だけを出してください。\n---\n{output_text}\n---"
+            )
         if is_valid:
             leak = check_ai_leak(output_text)
             if leak:
                 is_valid, msg = False, f"AI が作っているとわかる文があるので作り直します: 「{leak}」"
         # 似すぎは作り直すが、最後の2回は見逃す(投稿が止まるほうが困るため)
         if is_valid and attempt <= max_retries - 2:
+            candidate = output_text
             score = max((similarity(output_text, p) for p in recent_posts), default=0.0)
             if score >= similar_limit:
                 is_valid, msg = False, f"最近の投稿と似すぎています({score:.2f})"
@@ -314,10 +325,15 @@ def _run():
                     is_valid, msg = False, f"最近の投稿と同じ話です: 「{same}」"
                     # 同じ頼み方だと同じ話に戻りやすいので、避ける話をはっきり伝えて書き直させる
                     user_message += f"\n\n【書き直し】「{same}」と同じ話になりました。これとは違う出来事・違う相手・違う悩みで書いてください。"
+            if not is_valid and not fallback:
+                fallback = candidate
         if is_valid:
             break
         print(f"[試行{attempt}] {msg}")
-        if attempt == max_retries:
+        if attempt == max_retries and fallback:
+            print("作り直しが間に合わなかったので、似ているが長さなどは問題ない文を使います")
+            output_text = fallback
+        elif attempt == max_retries:
             debug_dir = Path(config["output_dir"])
             debug_dir.mkdir(parents=True, exist_ok=True)
             debug_path = debug_dir / f"debug_failed_{datetime.datetime.now().strftime('%Y%m%d_%H%M%S')}.txt"
