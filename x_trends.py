@@ -181,9 +181,10 @@ def pick_for_threads(recent_names: list[str], recent_titles: list[str]) -> dict 
         "- 良い: 賛否が分かれる、誰でも自分の話として語れる（食べ物・買い物・仕事・家族・季節の行事・流行り言葉・話題の番組や作品など）\n"
         "- 選ばない: 政治・選挙・宗教・事件・事故・訃報・病気・災害・炎上や不祥事や謝罪・一般の個人が中心の話・"
         "意味が分からない単語・ゲームなどの内輪の話・お祝いのハッシュタグ・成人向け\n"
-        "- 最近の投稿と同じ話は選ばない\n"
+        "- 最近の投稿と同じ話は選ばない。下の「最近使ったトレンド」と同じ番組・出来事は、呼び方や略し方が違っても選ばない\n"
         "合うものが無ければ無理に選ばない。\n"
         "回答は JSON 1つだけ: {\"index\": 番号}、無ければ {\"index\": -1}。説明は書かない。\n\n"
+        f"【最近使ったトレンド】{'、'.join(recent_names[-12:]) or '(なし)'}\n\n"
         f"【トレンド】\n{trend_list}\n\n【最近の投稿】\n" + ("\n".join(f"- {t}" for t in recent_titles) or "(なし)")
     )
     r = anthropic.Anthropic().messages.create(model=PICK_MODEL, max_tokens=100, **claude_extra_params(PICK_MODEL),
