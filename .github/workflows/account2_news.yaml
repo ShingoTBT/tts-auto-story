@@ -139,6 +139,8 @@ jobs:
           ZERNIO_TIKTOK_ACCOUNT_ID_2: ${{ secrets.ZERNIO_TIKTOK_ACCOUNT_ID_2 }}
           # 11-01〜 X の日本のトレンド(x_trends.py)
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          # 12-31〜 TikTok の下調べ(tiktok_research.py)。未登録でも投稿は止まらない
+          MONID_API_KEY: ${{ secrets.MONID_API_KEY }}
         run: python fetch_trending_news.py ${{ steps.pick.outputs.config }}
 
       - name: Generate news story

@@ -270,6 +270,7 @@ def select_topic_items_with_ai(items: list[dict], topic: str, model: str, recent
         except Exception:
             continue
         if 0 <= idx < len(items):
+            items[idx]["star"] = str(row[-1]).strip()   # 主役の名前(12-31〜 tiktok_research.py が検索に使う)
             scored.append((fame, comment, idx, star))
     # 並べ方(ユーザー希望 10-23): 知名度の高い人(4以上)を先に → その中でコメントが集まりそうな順 → 知名度 → 同点はランダム
     scored.sort(key=lambda x: (-(x[0] >= 4), -x[1], -x[0], random.random()))
@@ -496,6 +497,10 @@ def main():
                 config.get("topic_filter_rules"),
             )
             print(f"AIが選んだ記事: {len(trend_items)}件")
+            # 12-31〜 TikTok で今伸びている話題を調べて、候補を並べ直す(tiktok_research.py。できないときは元の順番のまま)
+            from tiktok_research import is_active, rerank
+            if is_active(config):
+                trend_items = rerank(trend_items, config)
         except Exception as e:
             print(f"  AIでの絞り込みに失敗したため、キーワードで絞り込みます: {e}")
             trend_items = select_topic_items_by_keywords(
