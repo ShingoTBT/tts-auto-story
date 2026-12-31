@@ -197,6 +197,17 @@ def validate_length(text: str, min_chars: int, max_chars: int) -> tuple[bool, st
     return True, "OK"
 
 
+def length_fix_target(length: int, min_chars: int, max_chars: int) -> tuple[int, int]:
+    """長さで落ちた文を書き直させるときに頼む文字数の幅。
+    短すぎ：下限ぎりぎりを頼むと少し足りない文が続いた(12-31 194文字で7回とも不合格)ので、
+    まん中より少し上を頼む(200〜300文字なら 240〜270)。
+    長すぎ：AI は頼んだ長さより2割ほど長く書くので、上限よりかなり短く頼む(200〜230。12-30 の直しのまま)。"""
+    span = max_chars - min_chars
+    if length < min_chars:
+        return min_chars + round(span * 0.4), min_chars + round(span * 0.7)
+    return min_chars, max(min_chars + 20, max_chars - 70)
+
+
 def clean_dedup_title(t: str) -> str:
     """重複チェック用の要約として使える短い一言だけを返す。長文・複数行（AIの相談文や解説が混ざったもの）は空にする"""
     t = (t or "").strip()
@@ -311,11 +322,11 @@ def _run():
         is_valid, msg = validate_length(output_text, min_chars, max_chars)
         if not is_valid:
             # 何も伝えずに作り直すと何度も長くなるので、今の文を見せて長さだけ直させる
+            low, high = length_fix_target(len(output_text), min_chars, max_chars)
             length_note = (
                 f"\n\n【長さの直し】次の文は{len(output_text)}文字でした。話の中身は変えずに、"
-                f"{'文を2つか3つ削って短くし' if len(output_text) > max_chars else '少しだけ詳しくし'}、"
-                # AI は頼んだ長さより2割ほど長く書くので、上限よりかなり短く頼む
-                f"{min_chars}〜{max(min_chars + 20, max_chars - 70)}文字に書き直してください。"
+                f"{'文を2つか3つ削って短くし' if len(output_text) > max_chars else '具体的な場面や気持ちを1〜2文足して少し詳しくし'}、"
+                f"{low}〜{high}文字に書き直してください。"
                 f"書き直した本文だけを出してください。\n---\n{output_text}\n---"
             )
         if is_valid:
