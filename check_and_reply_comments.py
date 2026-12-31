@@ -195,36 +195,39 @@ def get_comment_count(api_key: str, post_id: str, account_id: str, max_pages: in
     return total
 
 
+OWN_COMMENT_MAX_PAGES = 40  # 1ページ100件まで
+
+
 def has_own_comment(api_key: str, post_id: str, account_id: str, own_username: str) -> bool:
     """
     この投稿に、指定アカウント自身によるコメントが既についているかを確認する。
     (自動投稿・手動投稿を問わず、二重コメントを防ぐため)
 
-    運用上、自分でコメントする際は必ずピン留めしているため、
-    自分のコメントは常に一覧の先頭に来る想定。そのため1ページ目だけ確認すれば十分で、
-    バズった投稿でも全件ページネーションする必要がない。
+    以前は「自分のコメントは必ずピン留めで先頭にある」前提で1ページ目(25件)だけを見ていたが、
+    Muse が付けるコメントはピン留めされず、コメントの多い投稿で見落とした(2027-01-01)。
+    見つかるまで最後のページまで読む。多すぎて最後まで読めなかったときは「無い」と言い切れないので例外にする
+    (呼び出し側は、コメント待ちのままにするか、二重に付けないよう今回は見送る)。
     """
     if not own_username:
         return False
 
     own_username_clean = own_username.lstrip("@").lower()
 
-    r = zernio("GET", f"inbox/comments/{post_id}", api_key, params={"accountId": account_id})
-    data = r.json()
-    comments = data.get("comments", data.get("data", []))
-
-    for c in comments:
-        if (c.get("from") or {}).get("isOwner"):
-            return True
-        author = str(
-            c.get("username")
-            or c.get("from", {}).get("username", "")
-            or c.get("authorUsername", "")
-        ).lstrip("@").lower()
-        if author and author == own_username_clean:
-            return True
-
-    return False
+    params = {"accountId": account_id, "limit": 100}
+    for _ in range(OWN_COMMENT_MAX_PAGES):
+        data = zernio("GET", f"inbox/comments/{post_id}", api_key, params=params).json()
+        for c in data.get("comments", data.get("data", [])):
+            sender = c.get("from") or {}
+            if sender.get("isOwner"):
+                return True
+            author = str(c.get("username") or sender.get("username") or c.get("authorUsername") or "").lstrip("@").lower()
+            if author and author == own_username_clean:
+                return True
+        pagination = data.get("pagination") or {}
+        if not (pagination.get("hasMore") and pagination.get("cursor")):
+            return False
+        params["cursor"] = pagination["cursor"]
+    raise RuntimeError(f"コメントが多く、{OWN_COMMENT_MAX_PAGES}ページ見ても最後まで確かめられませんでした")
 
 
 def post_reply_comment(api_key: str, post_id: str, account_id: str, text: str, suppress_preview: bool = False) -> dict:
